@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T16:54:27.079268+00:00",
+ "actualizado": "2026-11-28T23:42:02.361396+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -30,7 +30,7 @@
    "metodo": "RSS",
    "url": "https://ucsc.cl/medios-ucsc/noticias/feed/",
    "revisadas": 10,
-   "filtradas": 2,
+   "filtradas": 1,
    "error": null
   },
   {
@@ -89,12 +89,12 @@
   },
   {
    "sigla": "3IE-USM",
-   "ok": true,
-   "metodo": "RSS",
-   "url": "https://3ie.usm.cl/feed/",
-   "revisadas": 10,
-   "filtradas": 9,
-   "error": null
+   "ok": false,
+   "metodo": null,
+   "url": null,
+   "revisadas": 0,
+   "filtradas": 0,
+   "error": "sin titulares"
   },
   {
    "sigla": "UCT-DIRITT",
