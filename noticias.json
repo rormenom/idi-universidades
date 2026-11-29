@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T23:42:02.361396+00:00",
+ "actualizado": "2026-11-29T07:30:03.557573+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -71,12 +71,12 @@
   },
   {
    "sigla": "UDLA",
-   "ok": false,
-   "metodo": null,
-   "url": null,
-   "revisadas": 0,
-   "filtradas": 0,
-   "error": "HTTP 403"
+   "ok": true,
+   "metodo": "RSS",
+   "url": "https://actualidad.udla.cl/feed/",
+   "revisadas": 12,
+   "filtradas": 3,
+   "error": null
   },
   {
    "sigla": "USM",
@@ -89,12 +89,12 @@
   },
   {
    "sigla": "3IE-USM",
-   "ok": false,
-   "metodo": null,
-   "url": null,
-   "revisadas": 0,
-   "filtradas": 0,
-   "error": "sin titulares"
+   "ok": true,
+   "metodo": "RSS",
+   "url": "https://3ie.usm.cl/feed/",
+   "revisadas": 10,
+   "filtradas": 9,
+   "error": null
   },
   {
    "sigla": "UCT-DIRITT",
