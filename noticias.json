@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T11:38:58.193187+00:00",
+ "actualizado": "2026-12-01T02:09:49.018568+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -12,7 +12,7 @@
    "metodo": "RSS",
    "url": "https://noticias.udec.cl/feed/",
    "revisadas": 10,
-   "filtradas": 2,
+   "filtradas": 3,
    "error": null
   },
   {
@@ -57,7 +57,7 @@
    "metodo": "RSS",
    "url": "https://noticias.unab.cl/feed/",
    "revisadas": 200,
-   "filtradas": 25,
+   "filtradas": 24,
    "error": null
   },
   {
@@ -71,12 +71,12 @@
   },
   {
    "sigla": "UDLA",
-   "ok": false,
-   "metodo": null,
-   "url": null,
-   "revisadas": 0,
-   "filtradas": 0,
-   "error": "HTTP 403"
+   "ok": true,
+   "metodo": "RSS",
+   "url": "https://actualidad.udla.cl/feed/",
+   "revisadas": 12,
+   "filtradas": 1,
+   "error": null
   },
   {
    "sigla": "USM",
@@ -107,6 +107,80 @@
   }
  ],
  "noticias": [
+  {
+   "id": "d6109197382f04bc",
+   "titulo": "Estudiantes de Bioquímica publican nueva revista para difundir el conocimiento científico más allá del lenguaje técnico",
+   "url": "https://noticias.udec.cl/estudiantes-de-bioquimica-publican-nueva-revista-rescire/",
+   "sigla": "UdeC",
+   "universidad": "Universidad de Concepción",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.udec.cl/app/uploads/2026/11/RESCIRE-Revista-cientifica-estudiantes-farmacia-17.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-11-30T19:20:54+00:00",
+   "visto": "2026-12-01T02:09:49.018568+00:00"
+  },
+  {
+   "id": "6a25d5c27312e4b3",
+   "titulo": "Docentes comparten sus innovaciones con la comunidad en la II Feria de Innovación en Docencia Universitaria",
+   "url": "https://noticias.udec.cl/docentes-comparten-sus-innovaciones-con-la-comunidad-en-la-ii-feria-de-innovacion-en-docencia-universitaria/",
+   "sigla": "UdeC",
+   "universidad": "Universidad de Concepción",
+   "conce": true,
+   "categorias": [
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "Educación",
+    "Innovación"
+   ],
+   "imagen": "https://noticias.udec.cl/app/uploads/2026/11/interior-articulo-e1796052349639.webp",
+   "foto_buscada": true,
+   "fecha": "2026-11-30T15:46:30+00:00",
+   "visto": "2026-12-01T02:09:49.018568+00:00"
+  },
+  {
+   "id": "e9f1ef89a1cae3ea",
+   "titulo": "Estudiantes UdeC obtienen primer lugar nacional con investigación sobre sostenibilidad tributaria",
+   "url": "https://noticias.udec.cl/estudiantes-udec-obtienen-primer-lugar-nacional-con-investigacion-sobre-sostenibilidad-tributaria/",
+   "sigla": "UdeC",
+   "universidad": "Universidad de Concepción",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "MedioAmbiente",
+    "Investigación"
+   ],
+   "imagen": "https://noticias.udec.cl/app/uploads/2026/11/1-3-scaled.webp",
+   "foto_buscada": true,
+   "fecha": "2026-11-30T15:19:33+00:00",
+   "visto": "2026-12-01T02:09:49.018568+00:00"
+  },
+  {
+   "id": "07f1c26784fe5838",
+   "titulo": "Robot humanoide UCSC une tradición e innovación en la centésima SAGO FISUR",
+   "url": "https://ucsc.cl/medios-ucsc/noticias/2026/11/robot-humanoide-ucsc-une-tradicion-e-innovacion-en-la-centesima-sago-fisur/",
+   "sigla": "UCSC",
+   "universidad": "Universidad Católica de la Santísima Concepción",
+   "conce": true,
+   "categorias": [
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "Innovación"
+   ],
+   "imagen": "https://ucsc-staging-20260409.b-cdn.net/uploads/2026/11/IMG_0914.JPG.jpeg?class=full",
+   "foto_buscada": true,
+   "fecha": "2026-11-30T12:00:00+00:00",
+   "visto": "2026-12-01T02:09:49.018568+00:00"
+  },
   {
    "id": "2db3de5f4e7edd09",
    "titulo": "Futuras profesoras de Educación Diferencial presentan investigaciones sobre inclusión educativa",
