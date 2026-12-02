@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T19:21:18.709154+00:00",
+ "actualizado": "2026-12-02T16:09:08.185515+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -30,7 +30,7 @@
    "metodo": "RSS",
    "url": "https://ucsc.cl/medios-ucsc/noticias/feed/",
    "revisadas": 10,
-   "filtradas": 3,
+   "filtradas": 4,
    "error": null
   },
   {
@@ -57,7 +57,7 @@
    "metodo": "RSS",
    "url": "https://noticias.unab.cl/feed/",
    "revisadas": 200,
-   "filtradas": 23,
+   "filtradas": 22,
    "error": null
   },
   {
@@ -107,6 +107,153 @@
   }
  ],
  "noticias": [
+  {
+   "id": "91af683afd4b1e88",
+   "titulo": "Lanzan libro sobre inédita expedición a Campo de Hielo Sur en la que participaron investigadores de Geología UNAB",
+   "url": "https://noticias.unab.cl/lanzan-libro-sobre-inedita-expedicion-a-campo-de-hielo-sur-en-la-que-participaron-investigadores-de-geologia-unab/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/Lanzamiento-del-Libro-Glaciar-Piramide-un-Glaciar-escondido_CRA17-2000x1333-1.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-02T15:27:39+00:00",
+   "visto": "2026-12-02T16:09:08.185515+00:00"
+  },
+  {
+   "id": "991354f8f379086f",
+   "titulo": "Startup 3IE-USM conecta a pacientes con químicos farmacéuticos para acompañar sus tratamientos",
+   "url": "https://3ie.usm.cl/startup-3ie-usm-conecta-a-pacientes-con-quimicos-farmaceuticos-para-acompanar-sus-tratamientos/",
+   "sigla": "3IE-USM",
+   "universidad": "Instituto 3IE (incubadora USM)",
+   "conce": false,
+   "categorias": [
+    "Emprendimiento"
+   ],
+   "hashtags": [
+    "Startups",
+    "Emprendimiento"
+   ],
+   "imagen": "https://3ie.usm.cl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-10.43.07.jpeg",
+   "foto_buscada": true,
+   "fecha": "2026-12-02T15:27:12+00:00",
+   "visto": "2026-12-02T16:09:08.185515+00:00"
+  },
+  {
+   "id": "b02e8fb8c99a58a9",
+   "titulo": "Distinguen al Instituto 3IE-USM y su startup Comunidad Feliz en la Cumbre ACVC 2026",
+   "url": "https://3ie.usm.cl/distinguen-al-instituto-3ie-usm-y-su-startup-comunidad-feliz-en-la-cumbre-acvc-2026/",
+   "sigla": "3IE-USM",
+   "universidad": "Instituto 3IE (incubadora USM)",
+   "conce": false,
+   "categorias": [
+    "Emprendimiento"
+   ],
+   "hashtags": [
+    "Startups",
+    "Emprendimiento"
+   ],
+   "imagen": "https://3ie.usm.cl/wp-content/uploads/2026/12/image002-5-edited-1024x498.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-02T15:12:06+00:00",
+   "visto": "2026-12-02T16:09:08.185515+00:00"
+  },
+  {
+   "id": "a6411ed277db4e62",
+   "titulo": "Futuros docentes UNAB adquieren herramientas de investigación educativa en seminario académico",
+   "url": "https://noticias.unab.cl/futuros-docentes-unab-adquieren-herramientas-de-investigacion-educativa-en-seminario-academico/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Educación",
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/10/Estudiar1000.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-02T13:22:20+00:00",
+   "visto": "2026-12-02T16:09:08.185515+00:00"
+  },
+  {
+   "id": "add151af274ba551",
+   "titulo": "UCSC presenta 12 proyectos FIUT sobre género y policy briefs",
+   "url": "https://ucsc.cl/medios-ucsc/noticias/2026/12/ucsc-presenta-12-proyectos-fiut-sobre-genero-y-policy-briefs/",
+   "sigla": "UCSC",
+   "universidad": "Universidad Católica de la Santísima Concepción",
+   "conce": true,
+   "categorias": [
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "Innovación"
+   ],
+   "imagen": "https://media.ucsc.cl/uploads/2026/12/DSC05850-scaled.jpg?class=full",
+   "foto_buscada": true,
+   "fecha": "2026-12-02T13:00:00+00:00",
+   "visto": "2026-12-02T16:09:08.185515+00:00"
+  },
+  {
+   "id": "fd4165cc1112a5fb",
+   "titulo": "Facultad de Ciencias UCSC participa en encuentro nacional que aborda los desafíos de la formación científica y la investigación",
+   "url": "https://ucsc.cl/medios-ucsc/noticias/2026/12/facultad-de-ciencias-ucsc-participa-en-encuentro-nacional-que-aborda-los-desafios-de-la-formacion-cientifica-y-la-investigacion/",
+   "sigla": "UCSC",
+   "universidad": "Universidad Católica de la Santísima Concepción",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://media.ucsc.cl/uploads/2026/12/Facultad-de-Ciencias-UCSC-participa-en-encuentro-nacional-que-aborda-los-desafios-de-la-formacion-cientifica-y-la-investigacion.jpg.jpeg?class=full",
+   "foto_buscada": true,
+   "fecha": "2026-12-02T01:54:51+00:00",
+   "visto": "2026-12-02T16:09:08.185515+00:00"
+  },
+  {
+   "id": "c0e0472845e388fc",
+   "titulo": "Cooperación y movilidad: UdeC busca ampliar vínculos académicos y científicos con Bélgica",
+   "url": "https://noticias.udec.cl/cooperacion-y-movilidad-udec-busca-ampliar-vinculos-academicos-y-cientificos-con-belgica/",
+   "sigla": "UdeC",
+   "universidad": "Universidad de Concepción",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.udec.cl/app/uploads/2026/12/Saludo-protocolar-con-Embajador-de-Belgica-2.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-01T20:53:36+00:00",
+   "visto": "2026-12-02T16:09:08.185515+00:00"
+  },
+  {
+   "id": "de9bf0f6d34d3f91",
+   "titulo": "Comisión de Investigación del CRUCH reelige a Vicerrector Brante como vicepresidente",
+   "url": "https://ucsc.cl/medios-ucsc/noticias/2026/12/ucsc-vicepresidencia-comision-investigacion-cruch/",
+   "sigla": "UCSC",
+   "universidad": "Universidad Católica de la Santísima Concepción",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://media.ucsc.cl/uploads/2026/11/dr.-Antonio-Brante.png?class=full",
+   "foto_buscada": true,
+   "fecha": "2026-12-01T20:06:22+00:00",
+   "visto": "2026-12-02T16:09:08.185515+00:00"
+  },
   {
    "id": "3172a624a9f5e25f",
    "titulo": "UCSC adjudica cuatro proyectos de Investigación e Identidad Católica",
