@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T16:09:08.185515+00:00",
+ "actualizado": "2026-12-03T18:12:31.321317+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -12,7 +12,7 @@
    "metodo": "RSS",
    "url": "https://noticias.udec.cl/feed/",
    "revisadas": 10,
-   "filtradas": 2,
+   "filtradas": 3,
    "error": null
   },
   {
@@ -21,7 +21,7 @@
    "metodo": "RSS",
    "url": "https://noticias.ubiobio.cl/feed/",
    "revisadas": 20,
-   "filtradas": 3,
+   "filtradas": 4,
    "error": null
   },
   {
@@ -30,7 +30,7 @@
    "metodo": "RSS",
    "url": "https://ucsc.cl/medios-ucsc/noticias/feed/",
    "revisadas": 10,
-   "filtradas": 4,
+   "filtradas": 2,
    "error": null
   },
   {
@@ -39,7 +39,7 @@
    "metodo": "RSS",
    "url": "https://www.udd.cl/feed/",
    "revisadas": 9,
-   "filtradas": 0,
+   "filtradas": 1,
    "error": null
   },
   {
@@ -57,7 +57,7 @@
    "metodo": "RSS",
    "url": "https://noticias.unab.cl/feed/",
    "revisadas": 200,
-   "filtradas": 22,
+   "filtradas": 25,
    "error": null
   },
   {
@@ -98,15 +98,315 @@
   },
   {
    "sigla": "UCT-DIRITT",
-   "ok": false,
-   "metodo": null,
-   "url": null,
-   "revisadas": 0,
-   "filtradas": 0,
-   "error": "SSLError"
+   "ok": true,
+   "metodo": "HTML",
+   "url": "https://diritt.uct.cl/noticias/",
+   "revisadas": 9,
+   "filtradas": 7,
+   "error": null
   }
  ],
  "noticias": [
+  {
+   "id": "0903caa118809a6c",
+   "titulo": "DIRITT-UCT recibió a la Universidad Católica del Norte en gira tecnológica sobre investigación e innovación",
+   "url": "https://diritt.uct.cl/diritt-uct-recibio-a-la-universidad-catolica-del-norte-en-gira-tecnologica-sobre-investigacion-e-innovacion/",
+   "sigla": "UCT-DIRITT",
+   "universidad": "UCT, Innovación y Transferencia Tecnológica",
+   "conce": false,
+   "categorias": [
+    "I+D",
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "Investigación",
+    "Innovación"
+   ],
+   "imagen": null,
+   "foto_buscada": true,
+   "fecha": null,
+   "visto": "2026-12-03T18:12:31.321317+00:00"
+  },
+  {
+   "id": "9a431b5a9e0e9b87",
+   "titulo": "UC Temuco y UC Silva Henríquez fortalecen la colaboración interuniversitaria para impulsar la innovación social y la sustentabilidad",
+   "url": "https://diritt.uct.cl/uc-temuco-y-uc-silva-henriquez-fortalecen-la-colaboracion-interuniversitaria-para-impulsar-la-innovacion-social-y-la-sustentabilidad/",
+   "sigla": "UCT-DIRITT",
+   "universidad": "UCT, Innovación y Transferencia Tecnológica",
+   "conce": false,
+   "categorias": [
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "MedioAmbiente",
+    "Innovación"
+   ],
+   "imagen": null,
+   "foto_buscada": true,
+   "fecha": null,
+   "visto": "2026-12-03T18:12:31.321317+00:00"
+  },
+  {
+   "id": "f50f19b7a9439091",
+   "titulo": "De la investigación al emprendimiento: dos alumni UCT participan en Ignition University",
+   "url": "https://diritt.uct.cl/de-la-investigacion-al-emprendimiento-dos-alumni-uct-participan-en-ignition-university/",
+   "sigla": "UCT-DIRITT",
+   "universidad": "UCT, Innovación y Transferencia Tecnológica",
+   "conce": false,
+   "categorias": [
+    "I+D",
+    "Emprendimiento"
+   ],
+   "hashtags": [
+    "Emprendimiento",
+    "Investigación"
+   ],
+   "imagen": null,
+   "foto_buscada": true,
+   "fecha": null,
+   "visto": "2026-12-03T18:12:31.321317+00:00"
+  },
+  {
+   "id": "7aa98c133257a8b6",
+   "titulo": "UC Temuco destaca adjudicación de proyecto VIU 2026 que busca transformar melaza en insumo industrial",
+   "url": "https://diritt.uct.cl/uc-temuco-destaca-adjudicacion-de-proyecto-viu-2026-que-busca-transformar-melaza-en-insumo-industrial/",
+   "sigla": "UCT-DIRITT",
+   "universidad": "UCT, Innovación y Transferencia Tecnológica",
+   "conce": false,
+   "categorias": [
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "VIU",
+    "Innovación"
+   ],
+   "imagen": null,
+   "foto_buscada": true,
+   "fecha": null,
+   "visto": "2026-12-03T18:12:31.321317+00:00"
+  },
+  {
+   "id": "4cf069b23172557f",
+   "titulo": "Académicos UCT participan en encuentro internacional de investigación y creación en Colombia",
+   "url": "https://diritt.uct.cl/academicos-uct-participan-en-encuentro-internacional-de-investigacion-y-creacion-en-colombia/",
+   "sigla": "UCT-DIRITT",
+   "universidad": "UCT, Innovación y Transferencia Tecnológica",
+   "conce": false,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": null,
+   "foto_buscada": true,
+   "fecha": null,
+   "visto": "2026-12-03T18:12:31.321317+00:00"
+  },
+  {
+   "id": "878dc0d7bfba713b",
+   "titulo": "DIRITT reconoce adjudicación de 17 proyectos de I+D+i y destaca fortalecimiento de capacidades a través del InES I+D",
+   "url": "https://diritt.uct.cl/diritt-reconoce-adjudicacion-de-17-proyectos-de-idi-y-destaca-fortalecimiento-de-capacidades-a-traves-del-ines-id/",
+   "sigla": "UCT-DIRITT",
+   "universidad": "UCT, Innovación y Transferencia Tecnológica",
+   "conce": false,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": null,
+   "foto_buscada": true,
+   "fecha": null,
+   "visto": "2026-12-03T18:12:31.321317+00:00"
+  },
+  {
+   "id": "d63b54f92dfb9ec7",
+   "titulo": "DIRITT participa en jornada de mentoría para abordar desafíos de innovación de empresas regionales",
+   "url": "https://diritt.uct.cl/diritt-participa-en-jornada-de-mentoria-para-abordar-desafios-de-innovacion-de-empresas-regionales/",
+   "sigla": "UCT-DIRITT",
+   "universidad": "UCT, Innovación y Transferencia Tecnológica",
+   "conce": false,
+   "categorias": [
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "Innovación"
+   ],
+   "imagen": null,
+   "foto_buscada": true,
+   "fecha": null,
+   "visto": "2026-12-03T18:12:31.321317+00:00"
+  },
+  {
+   "id": "866f80ad3cc42637",
+   "titulo": "Estudiantes del programa de iniciación científica del IICS ganan premio en congreso de enfermería",
+   "url": "https://noticias.unab.cl/estudiantes-del-programa-de-iniciacion-cientifica-del-iics-ganan-premio-en-congreso-de-enfermeria-2/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/Analy-y-Victoria-2-3-e1796305515196.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-03T13:53:35+00:00",
+   "visto": "2026-12-03T18:12:31.321317+00:00"
+  },
+  {
+   "id": "d34ba944bcb42449",
+   "titulo": "Endowment UNAB reúne a estudiantes y alumni en su cuarta Feria de Emprendimiento Innovador",
+   "url": "https://noticias.unab.cl/endowment-unab-reune-a-estudiantes-y-alumni-en-su-cuarta-feria-de-emprendimiento-innovador/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "Emprendimiento"
+   ],
+   "hashtags": [
+    "Emprendimiento"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/Feria-de-Emprendimiento-Endowment_CRA61-900x600-1.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-03T13:44:13+00:00",
+   "visto": "2026-12-03T18:12:31.321317+00:00"
+  },
+  {
+   "id": "e120df5c72a4dee9",
+   "titulo": "UBB reunió a estudiantes de Colombia, Cuba, Ecuador, México, Perú y Chile en su 14º Encuentro de Investigación de Postgrado",
+   "url": "https://noticias.ubiobio.cl/2026/12/03/ubb-reunio-a-estudiantes-de-colombia-cuba-ecuador-mexico-peru-y-chile-en-su-14o-encuentro-de-investigacion-de-postgrado/",
+   "sigla": "UBB",
+   "universidad": "Universidad del Bío-Bío",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.ubiobio.cl/wp-content/uploads//2026/12/IMG_1738-1080x719.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-03T12:25:11+00:00",
+   "visto": "2026-12-03T18:12:31.321317+00:00"
+  },
+  {
+   "id": "42a506a5484766ac",
+   "titulo": "Diplomado DIGCRA de la UBB y el SSÑ fortalece la innovación en la red de salud con seis nuevos proyectos",
+   "url": "https://noticias.ubiobio.cl/2026/12/03/diplomado-digcra-de-la-ubb-y-el-ssn-fortalece-la-innovacion-en-la-red-de-salud-con-seis-nuevos-proyectos/",
+   "sigla": "UBB",
+   "universidad": "Universidad del Bío-Bío",
+   "conce": true,
+   "categorias": [
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "Salud",
+    "Innovación"
+   ],
+   "imagen": "https://noticias.ubiobio.cl/wp-content/uploads//2026/12/DSC02706-1-scaled-e1796244282255-1080x529.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-03T12:00:00+00:00",
+   "visto": "2026-12-03T18:12:31.321317+00:00"
+  },
+  {
+   "id": "c6c6f0f73db6bf01",
+   "titulo": "Santiago Wild On Tour llegó por primera vez a la UdeC con cine de naturaleza y reflexión científica",
+   "url": "https://noticias.udec.cl/santiago-wild-on-tour-llego-por-primera-vez-a-la-udec-con-cine-de-naturaleza-y-reflexion-cientifica/",
+   "sigla": "UdeC",
+   "universidad": "Universidad de Concepción",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.udec.cl/app/uploads/2026/12/Festival-Santiago-Wild-30.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-02T20:05:17+00:00",
+   "visto": "2026-12-03T18:12:31.321317+00:00"
+  },
+  {
+   "id": "56736a370da87960",
+   "titulo": "Decano FEN UNAB participó en Congreso AMPLIFICAR de ICARE sobre innovación y futuro del trabajo",
+   "url": "https://noticias.unab.cl/decano-fen-unab-participo-en-congreso-amplificar-de-icare-sobre-innovacion-y-futuro-del-trabajo/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "Innovación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/Foto-Congreso-AMPLIFICAR-1.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-02T19:38:24+00:00",
+   "visto": "2026-12-03T18:12:31.321317+00:00"
+  },
+  {
+   "id": "741c4d26c3fa7290",
+   "titulo": "Congreso Nacional de Magíster en Educación convoca a compartir investigaciones e innovaciones pedagógicas",
+   "url": "https://noticias.udec.cl/congreso-nacional-magister-educacion-2027-udec/",
+   "sigla": "UdeC",
+   "universidad": "Universidad de Concepción",
+   "conce": true,
+   "categorias": [
+    "I+D",
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "Educación",
+    "Investigación",
+    "Innovación"
+   ],
+   "imagen": "https://noticias.udec.cl/app/uploads/2026/10/10-05-Fachada-Facultad-de-Educacion-04-scaled.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-02T19:34:24+00:00",
+   "visto": "2026-12-03T18:12:31.321317+00:00"
+  },
+  {
+   "id": "5b703af7c0f5fd57",
+   "titulo": "Universidad del Desarrollo y Philips firman convenio para impulsar la innovación, investigación aplicada y desarrollo de talento",
+   "url": "https://www.udd.cl/noticias/2026/12/02/universidad-del-desarrollo-y-philips-firman-convenio-para-impulsar-la-innovacion-la-investigacion-aplicada-y-el-desarrollo-de-talento/",
+   "sigla": "UDD",
+   "universidad": "Universidad del Desarrollo",
+   "conce": true,
+   "categorias": [
+    "I+D",
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "Investigación",
+    "Innovación"
+   ],
+   "imagen": "https://www.udd.cl/wp-content/uploads/2026/12/philips_udd_vst-7594-960x567.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-02T19:04:11+00:00",
+   "visto": "2026-12-03T18:12:31.321317+00:00"
+  },
+  {
+   "id": "515ec70b544529e8",
+   "titulo": "UBB destaca en avances sobre innovación y acompañamiento durante encuentro nacional de tutorías pares",
+   "url": "https://noticias.ubiobio.cl/2026/12/02/ubb-destaca-en-avances-sobre-innovacion-y-acompanamiento-durante-encuentro-nacional-de-tutorias-pares/",
+   "sigla": "UBB",
+   "universidad": "Universidad del Bío-Bío",
+   "conce": true,
+   "categorias": [
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "Innovación"
+   ],
+   "imagen": "https://noticias.ubiobio.cl/wp-content/uploads//2026/12/Encuentro-2-1080x810.jpeg",
+   "foto_buscada": true,
+   "fecha": "2026-12-02T16:15:19+00:00",
+   "visto": "2026-12-03T18:12:31.321317+00:00"
+  },
   {
    "id": "91af683afd4b1e88",
    "titulo": "Lanzan libro sobre inédita expedición a Campo de Hielo Sur en la que participaron investigadores de Geología UNAB",
