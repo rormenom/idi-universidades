@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T18:12:31.321317+00:00",
+ "actualizado": "2026-12-04T09:42:57.725516+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -12,7 +12,7 @@
    "metodo": "RSS",
    "url": "https://noticias.udec.cl/feed/",
    "revisadas": 10,
-   "filtradas": 3,
+   "filtradas": 1,
    "error": null
   },
   {
@@ -57,7 +57,7 @@
    "metodo": "RSS",
    "url": "https://noticias.unab.cl/feed/",
    "revisadas": 200,
-   "filtradas": 25,
+   "filtradas": 26,
    "error": null
   },
   {
@@ -75,7 +75,7 @@
    "metodo": "RSS",
    "url": "https://actualidad.udla.cl/feed/",
    "revisadas": 12,
-   "filtradas": 0,
+   "filtradas": 1,
    "error": null
   },
   {
@@ -107,6 +107,63 @@
   }
  ],
  "noticias": [
+  {
+   "id": "25adfa707343a2c8",
+   "titulo": "Investigadora UNAB se adjudica FONIS 2026 para innovador proyecto que busca mejorar la calidad de vida de mujeres con cáncer de mama",
+   "url": "https://noticias.unab.cl/investigadora-de-kinesiologia-unab-se-adjudica-fonis-2026-para-innovador-proyecto-que-busca-mejorar-la-calidad-de-vida-de-mujeres-con-cancer-de-mama/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Salud",
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/ramirez.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-04T01:38:04+00:00",
+   "visto": "2026-12-04T09:42:57.725516+00:00"
+  },
+  {
+   "id": "665522ddf9bdfeec",
+   "titulo": "Académicos de UDLA participan en ECAD 2026 con presentaciones sobre innovación y acompañamiento docente",
+   "url": "https://actualidad.udla.cl/2026/12/academicos-de-udla-participan-en-ecad-2026-con-presentaciones-sobre-innovacion-y-acompanamiento-docente/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "Educación",
+    "Innovación"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/12/ECAD3-1024x576.jpeg",
+   "foto_buscada": true,
+   "fecha": "2026-12-03T21:21:39+00:00",
+   "visto": "2026-12-04T09:42:57.725516+00:00"
+  },
+  {
+   "id": "8c905dd4819d80e3",
+   "titulo": "El futuro del borde costero del Biobío exige más investigación y ordenamiento territorial",
+   "url": "https://ucsc.cl/medios-ucsc/noticias/2026/12/el-futuro-del-borde-costero-del-biobio-exige-mas-investigacion-y-ordenamiento-territorial/",
+   "sigla": "UCSC",
+   "universidad": "Universidad Católica de la Santísima Concepción",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Biobío",
+    "Investigación"
+   ],
+   "imagen": "https://media.ucsc.cl/uploads/2026/12/5-14.jpg?class=full",
+   "foto_buscada": true,
+   "fecha": "2026-12-03T19:54:42+00:00",
+   "visto": "2026-12-04T09:42:57.725516+00:00"
+  },
   {
    "id": "0903caa118809a6c",
    "titulo": "DIRITT-UCT recibió a la Universidad Católica del Norte en gira tecnológica sobre investigación e innovación",
@@ -240,6 +297,24 @@
    "visto": "2026-12-03T18:12:31.321317+00:00"
   },
   {
+   "id": "1072dffbf721b41e",
+   "titulo": "Foro Científico Chile-Francia abre nuevas oportunidades de colaboración para la UdeC",
+   "url": "https://noticias.udec.cl/foro-cientifico-chile-francia-abre-nuevas-oportunidades-de-colaboracion-para-la-udec/",
+   "sigla": "UdeC",
+   "universidad": "Universidad de Concepción",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.udec.cl/app/uploads/2026/12/ForoClFr1-1-e1796321151625.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-03T18:09:59+00:00",
+   "visto": "2026-12-04T09:42:57.725516+00:00"
+  },
+  {
    "id": "866f80ad3cc42637",
    "titulo": "Estudiantes del programa de iniciación científica del IICS ganan premio en congreso de enfermería",
    "url": "https://noticias.unab.cl/estudiantes-del-programa-de-iniciacion-cientifica-del-iics-ganan-premio-en-congreso-de-enfermeria-2/",
@@ -252,7 +327,7 @@
    "hashtags": [
     "Investigación"
    ],
-   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/Analy-y-Victoria-2-3-e1796305515196.webp",
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/Estudiantes-y-Katiuska-e1796324968260.webp",
    "foto_buscada": true,
    "fecha": "2026-12-03T13:53:35+00:00",
    "visto": "2026-12-03T18:12:31.321317+00:00"
