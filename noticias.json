@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T09:42:57.725516+00:00",
+ "actualizado": "2026-12-04T19:06:14.773086+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -12,7 +12,7 @@
    "metodo": "RSS",
    "url": "https://noticias.udec.cl/feed/",
    "revisadas": 10,
-   "filtradas": 1,
+   "filtradas": 2,
    "error": null
   },
   {
@@ -21,7 +21,7 @@
    "metodo": "RSS",
    "url": "https://noticias.ubiobio.cl/feed/",
    "revisadas": 20,
-   "filtradas": 4,
+   "filtradas": 3,
    "error": null
   },
   {
@@ -39,7 +39,7 @@
    "metodo": "RSS",
    "url": "https://www.udd.cl/feed/",
    "revisadas": 9,
-   "filtradas": 1,
+   "filtradas": 2,
    "error": null
   },
   {
@@ -93,7 +93,7 @@
    "metodo": "RSS",
    "url": "https://3ie.usm.cl/feed/",
    "revisadas": 10,
-   "filtradas": 9,
+   "filtradas": 8,
    "error": null
   },
   {
@@ -107,6 +107,99 @@
   }
  ],
  "noticias": [
+  {
+   "id": "60f592391d98d5fd",
+   "titulo": "Alcalinización oceánica: investigadores advierten sobre la necesidad de evaluar sus riesgos ambientales",
+   "url": "https://noticias.udec.cl/alcalinizacion-oceanica-investigadores-advierten-sobre-la-necesidad-de-evaluar-sus-riesgos-ambientales/",
+   "sigla": "UdeC",
+   "universidad": "Universidad de Concepción",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "MedioAmbiente",
+    "Investigación"
+   ],
+   "imagen": "https://noticias.udec.cl/app/uploads/2025/09/Boya-Oceanografica--e1757508911253.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-04T18:22:23+00:00",
+   "visto": "2026-12-04T19:06:14.773086+00:00"
+  },
+  {
+   "id": "82ee1514f10eb3c5",
+   "titulo": "Hub de Negocios Sostenibles UNAB se adjudica línea de Corfo para acelerar desarrollo regional de Valparaíso",
+   "url": "https://noticias.unab.cl/hub-de-negocios-sostenibles-unab-se-adjudica-linea-de-corfo-para-acelerar-desarrollo-regional-de-valparaiso/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "Corfo",
+    "MedioAmbiente",
+    "Innovación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/Emprendimiento-2-1-1.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-04T16:46:26+00:00",
+   "visto": "2026-12-04T19:06:14.773086+00:00"
+  },
+  {
+   "id": "9d01c349866a27be",
+   "titulo": "Académicos UNAB presentaron investigaciones sobre docencia universitaria en tres encuentros",
+   "url": "https://noticias.unab.cl/academicos-unab-presentaron-investigaciones-sobre-docencia-universitaria-en-tres-encuentros/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/Equipo-en-congreso-educativo_800x533.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-04T16:17:37+00:00",
+   "visto": "2026-12-04T19:06:14.773086+00:00"
+  },
+  {
+   "id": "2b89842d2d0bb67b",
+   "titulo": "Investigación busca determinar si el estrato socioeconómico influye en cómo percibimos las vocales del español de Chile",
+   "url": "https://noticias.udec.cl/percepcion-vocales-espanol-chile/",
+   "sigla": "UdeC",
+   "universidad": "Universidad de Concepción",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.udec.cl/app/uploads/2026/12/Vocalizacion-3.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-04T16:00:53+00:00",
+   "visto": "2026-12-04T19:06:14.773086+00:00"
+  },
+  {
+   "id": "e37fa681d0d614ee",
+   "titulo": "Investigadores descubren nueva especie de chinita en la cordillera de la Región de Atacama",
+   "url": "https://www.udd.cl/noticias/2026/12/04/investigadores-descubren-nueva-especie-de-chinita-en-la-cordillera-de-la-region-de-atacama/",
+   "sigla": "UDD",
+   "universidad": "Universidad del Desarrollo",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://www.udd.cl/wp-content/uploads/2026/12/eriopis-maricunga-3-960x540.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-04T15:07:48+00:00",
+   "visto": "2026-12-04T19:06:14.773086+00:00"
+  },
   {
    "id": "25adfa707343a2c8",
    "titulo": "Investigadora UNAB se adjudica FONIS 2026 para innovador proyecto que busca mejorar la calidad de vida de mujeres con cáncer de mama",
