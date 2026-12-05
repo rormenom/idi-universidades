@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T19:06:14.773086+00:00",
+ "actualizado": "2026-12-05T02:27:40.932981+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -12,7 +12,7 @@
    "metodo": "RSS",
    "url": "https://noticias.udec.cl/feed/",
    "revisadas": 10,
-   "filtradas": 2,
+   "filtradas": 4,
    "error": null
   },
   {
@@ -57,7 +57,7 @@
    "metodo": "RSS",
    "url": "https://noticias.unab.cl/feed/",
    "revisadas": 200,
-   "filtradas": 26,
+   "filtradas": 25,
    "error": null
   },
   {
@@ -107,6 +107,62 @@
   }
  ],
  "noticias": [
+  {
+   "id": "1ed090639b118479",
+   "titulo": "Referentes femeninos y experiencias científicas inspiran a acortar brechas de género en estudiantes de educación media",
+   "url": "https://noticias.udec.cl/referentes-femeninos-y-experiencias-cientificas-inspiran-a-acortar-brechas-de-genero-en-estudiantes-de-educacion-media/",
+   "sigla": "UdeC",
+   "universidad": "Universidad de Concepción",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Educación",
+    "Investigación"
+   ],
+   "imagen": "https://noticias.udec.cl/app/uploads/2026/12/Jornada-Mujeres-que-abren-camino-conversatorio-con-cientificas-y-profesionales-destacadas-en-carreras-STEM-15.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-04T20:59:12+00:00",
+   "visto": "2026-12-05T02:27:40.932981+00:00"
+  },
+  {
+   "id": "7888be5c3d448773",
+   "titulo": "UdeC lanza primer Museo Virtual de Suelos de Chile para acercar conocimiento científico a la comunidad",
+   "url": "https://noticias.udec.cl/udec-lanza-primer-museo-virtual-de-suelos-de-chile-para-acercar-conocimiento-cientifico-a-la-comunidad/",
+   "sigla": "UdeC",
+   "universidad": "Universidad de Concepción",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.udec.cl/app/uploads/2026/12/Nuevo-museo-virtual-de-suelos-1.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-04T20:38:38+00:00",
+   "visto": "2026-12-05T02:27:40.932981+00:00"
+  },
+  {
+   "id": "61f56274f0d2fe74",
+   "titulo": "UdeC muestra sus capacidades para impulsar la innovación forestal en ExpoCorma",
+   "url": "https://noticias.udec.cl/udec-muestra-sus-capacidades-para-impulsar-la-innovacion-forestal-en-expocorma/",
+   "sigla": "UdeC",
+   "universidad": "Universidad de Concepción",
+   "conce": true,
+   "categorias": [
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "Forestal",
+    "Innovación"
+   ],
+   "imagen": "https://noticias.udec.cl/app/uploads/2026/12/1-Expocorma-scaled-e1796413364999.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-04T19:49:28+00:00",
+   "visto": "2026-12-05T02:27:40.932981+00:00"
+  },
   {
    "id": "60f592391d98d5fd",
    "titulo": "Alcalinización oceánica: investigadores advierten sobre la necesidad de evaluar sus riesgos ambientales",
