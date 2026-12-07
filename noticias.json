@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T03:32:05.680229+00:00",
+ "actualizado": "2026-12-07T15:25:55.325102+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -71,12 +71,12 @@
   },
   {
    "sigla": "UDLA",
-   "ok": true,
-   "metodo": "RSS",
-   "url": "https://actualidad.udla.cl/feed/",
-   "revisadas": 12,
-   "filtradas": 1,
-   "error": null
+   "ok": false,
+   "metodo": null,
+   "url": null,
+   "revisadas": 0,
+   "filtradas": 0,
+   "error": "HTTP 403"
   },
   {
    "sigla": "USM",
@@ -107,6 +107,24 @@
   }
  ],
  "noticias": [
+  {
+   "id": "1aff6e8a40ee2980",
+   "titulo": "Del doctorado a los observatorios de Atacama: la experiencia científica de Lina Giraldo",
+   "url": "https://ucsc.cl/medios-ucsc/noticias/2026/12/doctorado-ciencias-universo-ucsc-atacama/",
+   "sigla": "UCSC",
+   "universidad": "Universidad Católica de la Santísima Concepción",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://media.ucsc.cl/uploads/2026/11/lina-giraldo.png?class=full",
+   "foto_buscada": true,
+   "fecha": "2026-12-07T12:00:00+00:00",
+   "visto": "2026-12-07T15:25:55.325102+00:00"
+  },
   {
    "id": "1ed090639b118479",
    "titulo": "Referentes femeninos y experiencias científicas inspiran a acortar brechas de género en estudiantes de educación media",
