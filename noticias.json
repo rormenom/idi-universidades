@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T15:25:55.325102+00:00",
+ "actualizado": "2026-12-08T05:03:52.070317+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -39,7 +39,7 @@
    "metodo": "RSS",
    "url": "https://www.udd.cl/feed/",
    "revisadas": 9,
-   "filtradas": 2,
+   "filtradas": 3,
    "error": null
   },
   {
@@ -57,7 +57,7 @@
    "metodo": "RSS",
    "url": "https://noticias.unab.cl/feed/",
    "revisadas": 200,
-   "filtradas": 25,
+   "filtradas": 28,
    "error": null
   },
   {
@@ -71,12 +71,12 @@
   },
   {
    "sigla": "UDLA",
-   "ok": false,
-   "metodo": null,
-   "url": null,
-   "revisadas": 0,
-   "filtradas": 0,
-   "error": "HTTP 403"
+   "ok": true,
+   "metodo": "RSS",
+   "url": "https://actualidad.udla.cl/feed/",
+   "revisadas": 12,
+   "filtradas": 1,
+   "error": null
   },
   {
    "sigla": "USM",
@@ -107,6 +107,79 @@
   }
  ],
  "noticias": [
+  {
+   "id": "a19e2f3455ad6970",
+   "titulo": "UNAB abordó los avances e innovaciones en la atención del paciente crítico en seminario internacional",
+   "url": "https://noticias.unab.cl/unab-abordo-los-avances-e-innovaciones-en-la-atencion-del-paciente-critico-en-seminario-internacional/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "Innovación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/ARM9124-2000x1335-2-e1796677114639.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-07T21:05:05+00:00",
+   "visto": "2026-12-08T05:03:52.070317+00:00"
+  },
+  {
+   "id": "8f4249cc0177657d",
+   "titulo": "Primer Congreso Diversidad, Innovación y Sociedad UNAB abordó los desafíos actuales de las Ciencias Sociales",
+   "url": "https://noticias.unab.cl/primer-congreso-diversidad-innovacion-y-sociedad-unab-abordo-los-desafios-actuales-de-las-ciencias-sociales/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "Innovación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/WhatsApp-Image-2026-12-07-at-17.32.54-e1796675854922.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-07T20:46:32+00:00",
+   "visto": "2026-12-08T05:03:52.070317+00:00"
+  },
+  {
+   "id": "39ff64b8ec3d2b9a",
+   "titulo": "Académicos y estudiantes de Derecho UNAB presentan investigaciones en Jornadas Nacionales de Derechos Humanos",
+   "url": "https://noticias.unab.cl/academicos-y-estudiantes-de-derecho-unab-presentan-investigaciones-en-jornadas-nacionales-de-derechos-humanos/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/Emilly-Duque-estudiante-de-magister-UNAB-1-e1796673724972.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-07T20:03:40+00:00",
+   "visto": "2026-12-08T05:03:52.070317+00:00"
+  },
+  {
+   "id": "70f803fff89d6c32",
+   "titulo": "Terapia Ocupacional UNAB realizó su primera Jornada de Investigación en Viña del Mar",
+   "url": "https://noticias.unab.cl/terapia-ocupacional-unab-realizo-su-primera-jornada-de-investigacion-en-vina-del-mar/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Mar",
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/jornada-4.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-07T16:17:55+00:00",
+   "visto": "2026-12-08T05:03:52.070317+00:00"
+  },
   {
    "id": "1aff6e8a40ee2980",
    "titulo": "Del doctorado a los observatorios de Atacama: la experiencia científica de Lina Giraldo",
@@ -199,6 +272,25 @@
    "foto_buscada": true,
    "fecha": "2026-12-04T18:22:23+00:00",
    "visto": "2026-12-04T19:06:14.773086+00:00"
+  },
+  {
+   "id": "aae8a959726536aa",
+   "titulo": "Expertos en innovación abordaron el uso de tecnología médica para la salud en Chile en seminario",
+   "url": "https://www.udd.cl/noticias/2026/12/04/expertos-en-innovacion-abordaron-el-uso-de-tecnologia-medica-para-la-salud-en-chile-en-seminario/",
+   "sigla": "UDD",
+   "universidad": "Universidad del Desarrollo",
+   "conce": true,
+   "categorias": [
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "Salud",
+    "Innovación"
+   ],
+   "imagen": "https://www.udd.cl/wp-content/uploads/2026/12/dsc_6932-960x640.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-04T17:10:32+00:00",
+   "visto": "2026-12-08T05:03:52.070317+00:00"
   },
   {
    "id": "82ee1514f10eb3c5",
