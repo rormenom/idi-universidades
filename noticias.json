@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T18:31:09.231799+00:00",
+ "actualizado": "2026-12-09T04:48:41.816087+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -39,7 +39,7 @@
    "metodo": "RSS",
    "url": "https://www.udd.cl/feed/",
    "revisadas": 9,
-   "filtradas": 3,
+   "filtradas": 4,
    "error": null
   },
   {
@@ -160,6 +160,24 @@
    "foto_buscada": true,
    "fecha": "2026-12-07T20:03:40+00:00",
    "visto": "2026-12-08T05:03:52.070317+00:00"
+  },
+  {
+   "id": "e3090c2f8d5b5850",
+   "titulo": "Investigación UDD publicada en Nature Communications revela diversidad genética no detectada del hantavirus",
+   "url": "https://www.udd.cl/noticias/2026/12/07/investigacion-udd-publicada-en-nature-communications-revela-diversidad-genetica-no-detectada-del-hantavirus/",
+   "sigla": "UDD",
+   "universidad": "Universidad del Desarrollo",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://www.udd.cl/wp-content/uploads/2022/11/hanta-960x706.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-07T18:28:27+00:00",
+   "visto": "2026-12-09T04:48:41.816087+00:00"
   },
   {
    "id": "70f803fff89d6c32",
