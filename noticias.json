@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T04:48:41.816087+00:00",
+ "actualizado": "2026-12-09T21:04:39.686376+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -12,7 +12,7 @@
    "metodo": "RSS",
    "url": "https://noticias.udec.cl/feed/",
    "revisadas": 10,
-   "filtradas": 3,
+   "filtradas": 4,
    "error": null
   },
   {
@@ -21,7 +21,7 @@
    "metodo": "RSS",
    "url": "https://noticias.ubiobio.cl/feed/",
    "revisadas": 20,
-   "filtradas": 3,
+   "filtradas": 4,
    "error": null
   },
   {
@@ -39,7 +39,7 @@
    "metodo": "RSS",
    "url": "https://www.udd.cl/feed/",
    "revisadas": 9,
-   "filtradas": 4,
+   "filtradas": 3,
    "error": null
   },
   {
@@ -57,7 +57,7 @@
    "metodo": "RSS",
    "url": "https://noticias.unab.cl/feed/",
    "revisadas": 200,
-   "filtradas": 28,
+   "filtradas": 27,
    "error": null
   },
   {
@@ -75,7 +75,7 @@
    "metodo": "RSS",
    "url": "https://actualidad.udla.cl/feed/",
    "revisadas": 12,
-   "filtradas": 1,
+   "filtradas": 2,
    "error": null
   },
   {
@@ -107,6 +107,158 @@
   }
  ],
  "noticias": [
+  {
+   "id": "2b89007586d1f7a8",
+   "titulo": "CSB UNAB obtiene su primera patente de invención por conservante natural elaborado a partir del pelón de la nuez",
+   "url": "https://noticias.unab.cl/csb-unab-obtiene-su-primera-patente-de-invencion-por-conservante-natural-elaborado-a-partir-del-pelon-de-la-nuez/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "Patentes",
+    "Innovación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/Ingredientes-microencapsulados_800x533.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-09T20:09:30+00:00",
+   "visto": "2026-12-09T21:04:39.686376+00:00"
+  },
+  {
+   "id": "6311b28024a27e67",
+   "titulo": "Académico UDLA presenta investigación sobre Inteligencia Artificial en el principal congreso de Investigación Operativa de Latinoamérica",
+   "url": "https://actualidad.udla.cl/2026/12/academico-udla-presenta-investigacion-sobre-inteligencia-artificial-en-el-principal-congreso-de-investigacion-operativa-de-latinoamerica/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "IA",
+    "Investigación"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/12/CLAIO-1-1024x425.png",
+   "foto_buscada": true,
+   "fecha": "2026-12-09T18:32:52+00:00",
+   "visto": "2026-12-09T21:04:39.686376+00:00"
+  },
+  {
+   "id": "3a2514477b2ab723",
+   "titulo": "Universidad de Las Américas lanza Magíster en Educación STEM para fortalecer la innovación educativa en la era de la Inteligencia Artificial",
+   "url": "https://actualidad.udla.cl/2026/12/universidad-de-las-americas-lanza-magister-en-educacion-stem-para-fortalecer-la-innovacion-educativa-en-la-era-de-la-inteligencia-artificial/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "IA",
+    "Educación",
+    "Innovación"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/05/Guillermo-Duran-1-1.png",
+   "foto_buscada": true,
+   "fecha": "2026-12-09T17:49:52+00:00",
+   "visto": "2026-12-09T21:04:39.686376+00:00"
+  },
+  {
+   "id": "1cb616b7b37c3cc2",
+   "titulo": "Biobío Circular conectó conocimiento ambiental y emprendimiento para impulsar la sostenibilidad",
+   "url": "https://noticias.udec.cl/biobio-circular-conecto-conocimiento-ambiental-y-emprendimiento-para-impulsar-la-sostenibilidad/",
+   "sigla": "UdeC",
+   "universidad": "Universidad de Concepción",
+   "conce": true,
+   "categorias": [
+    "Emprendimiento"
+   ],
+   "hashtags": [
+    "Emprendimiento",
+    "MedioAmbiente",
+    "Biobío"
+   ],
+   "imagen": "https://noticias.udec.cl/app/uploads/2026/12/1-scaled-e1796837646715.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-09T17:46:04+00:00",
+   "visto": "2026-12-09T21:04:39.686376+00:00"
+  },
+  {
+   "id": "be35844658fc2513",
+   "titulo": "Investigador del CNRS de Francia dictó dos charlas magistrales en la UBB",
+   "url": "https://noticias.ubiobio.cl/2026/12/09/investigador-del-cnrs-de-francia-dicto-dos-charlas-magistrales-en-la-ubb/",
+   "sigla": "UBB",
+   "universidad": "Universidad del Bío-Bío",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.ubiobio.cl/wp-content/uploads//2026/12/FOT9699-1080x720.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-09T16:03:49+00:00",
+   "visto": "2026-12-09T21:04:39.686376+00:00"
+  },
+  {
+   "id": "bbb8a6409710b829",
+   "titulo": "Universidad de Concepción y UNAB abren diálogo para impulsar iniciativas académicas y científicas conjuntas",
+   "url": "https://noticias.udec.cl/universidad-de-concepcion-y-unab-abren-dialogo-para-impulsar-iniciativas-academicas-y-cientificas-conjuntas/",
+   "sigla": "UdeC",
+   "universidad": "Universidad de Concepción",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Biobío",
+    "Investigación"
+   ],
+   "imagen": "https://noticias.udec.cl/app/uploads/2026/12/Saludo-protocolar-Rector-UNAB-7.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-09T15:47:11+00:00",
+   "visto": "2026-12-09T21:04:39.686376+00:00"
+  },
+  {
+   "id": "4222b32985359ebf",
+   "titulo": "Desafío Geotécnico reunió a 49 equipos en torno a la innovación y el diseño eficiente en ingeniería",
+   "url": "https://noticias.udec.cl/desafio-geotecnico-reunio-a-49-equipos-en-torno-a-la-innovacion-y-el-diseno-eficiente-en-ingenieria/",
+   "sigla": "UdeC",
+   "universidad": "Universidad de Concepción",
+   "conce": true,
+   "categorias": [
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "Innovación"
+   ],
+   "imagen": "https://noticias.udec.cl/app/uploads/2026/12/Desafio2-scaled-e1796827320596.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-09T15:00:34+00:00",
+   "visto": "2026-12-09T21:04:39.686376+00:00"
+  },
+  {
+   "id": "853b7cbee488d7ea",
+   "titulo": "Investigación científica logra ensamblar el genoma completo del jurel chileno, recurso clave para el manejo pesquero",
+   "url": "https://noticias.udec.cl/investigacion-cientifica-logra-ensamblar-el-genoma-completo-del-jurel-chileno-recurso-clave-para-el-manejo-pesquero/",
+   "sigla": "UdeC",
+   "universidad": "Universidad de Concepción",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Biotecnología",
+    "Investigación"
+   ],
+   "imagen": "https://noticias.udec.cl/app/uploads/2026/12/jurel-chileno_portada-e1796825597911.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-09T14:18:31+00:00",
+   "visto": "2026-12-09T21:04:39.686376+00:00"
+  },
   {
    "id": "a19e2f3455ad6970",
    "titulo": "UNAB abordó los avances e innovaciones en la atención del paciente crítico en seminario internacional",
@@ -174,7 +326,7 @@
    "hashtags": [
     "Investigación"
    ],
-   "imagen": "https://www.udd.cl/wp-content/uploads/2022/11/hanta-960x706.jpg",
+   "imagen": "https://www.udd.cl/wp-content/uploads/2026/12/whatsapp-image-2026-12-09-at-09-45-57-960x480.webp",
    "foto_buscada": true,
    "fecha": "2026-12-07T18:28:27+00:00",
    "visto": "2026-12-09T04:48:41.816087+00:00"
