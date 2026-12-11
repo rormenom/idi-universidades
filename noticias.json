@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T10:26:58.744130+00:00",
+ "actualizado": "2026-12-11T05:53:44.794555+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -12,7 +12,7 @@
    "metodo": "RSS",
    "url": "https://noticias.udec.cl/feed/",
    "revisadas": 10,
-   "filtradas": 2,
+   "filtradas": 1,
    "error": null
   },
   {
@@ -21,7 +21,7 @@
    "metodo": "RSS",
    "url": "https://noticias.ubiobio.cl/feed/",
    "revisadas": 20,
-   "filtradas": 4,
+   "filtradas": 3,
    "error": null
   },
   {
@@ -30,7 +30,7 @@
    "metodo": "RSS",
    "url": "https://ucsc.cl/medios-ucsc/noticias/feed/",
    "revisadas": 10,
-   "filtradas": 2,
+   "filtradas": 1,
    "error": null
   },
   {
@@ -57,7 +57,7 @@
    "metodo": "RSS",
    "url": "https://noticias.unab.cl/feed/",
    "revisadas": 200,
-   "filtradas": 27,
+   "filtradas": 28,
    "error": null
   },
   {
@@ -75,7 +75,7 @@
    "metodo": "RSS",
    "url": "https://actualidad.udla.cl/feed/",
    "revisadas": 12,
-   "filtradas": 2,
+   "filtradas": 1,
    "error": null
   },
   {
@@ -107,6 +107,62 @@
   }
  ],
  "noticias": [
+  {
+   "id": "8b26b8b771bceab1",
+   "titulo": "UdeC reconoce trayectorias estudiantiles en Hogares Universitarios y Comunidad Emprendedora",
+   "url": "https://noticias.udec.cl/udec-reconoce-trayectorias-estudiantiles-en-hogares-universitarios-y-comunidad-emprendedora/",
+   "sigla": "UdeC",
+   "universidad": "Universidad de Concepción",
+   "conce": true,
+   "categorias": [
+    "Emprendimiento"
+   ],
+   "hashtags": [
+    "Emprendimiento"
+   ],
+   "imagen": "https://noticias.udec.cl/app/uploads/2026/12/10-1-e1796935181946.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-10T20:56:32+00:00",
+   "visto": "2026-12-11T05:53:44.794555+00:00"
+  },
+  {
+   "id": "059e7076baabf9ab",
+   "titulo": "Alumni UNAB propone el uso de blogs académicos para enseñar escritura científica a escolares",
+   "url": "https://noticias.unab.cl/alumni-unab-propone-el-uso-de-blogs-academicos-para-ensenar-escritura-cientifica-a-escolares/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Educación",
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/Viviana-Pena-2-scaled.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-10T17:46:50+00:00",
+   "visto": "2026-12-11T05:53:44.794555+00:00"
+  },
+  {
+   "id": "11cc83e3917cb839",
+   "titulo": "UCSC fortalece el liderazgo femenino en ciencia e innovación en Women Open Innovation Biobío 2026",
+   "url": "https://ucsc.cl/medios-ucsc/noticias/2026/12/ucsc-fortalece-el-liderazgo-femenino-en-ciencia-e-innovacion-en-women-open-innovation-biobio-2026/",
+   "sigla": "UCSC",
+   "universidad": "Universidad Católica de la Santísima Concepción",
+   "conce": true,
+   "categorias": [
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "Biobío",
+    "Innovación"
+   ],
+   "imagen": "https://media.ucsc.cl/uploads/2026/12/14868bef-94cb-4ed2-9f96-53993bdf0f6b-2.jpg?class=full",
+   "foto_buscada": true,
+   "fecha": "2026-12-10T12:00:00+00:00",
+   "visto": "2026-12-11T05:53:44.794555+00:00"
+  },
   {
    "id": "2b89007586d1f7a8",
    "titulo": "CSB UNAB obtiene su primera patente de invención por conservante natural elaborado a partir del pelón de la nuez",
