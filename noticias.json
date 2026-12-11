@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T05:53:44.794555+00:00",
+ "actualizado": "2026-12-11T23:34:15.230223+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -57,7 +57,7 @@
    "metodo": "RSS",
    "url": "https://noticias.unab.cl/feed/",
    "revisadas": 200,
-   "filtradas": 28,
+   "filtradas": 27,
    "error": null
   },
   {
@@ -75,7 +75,7 @@
    "metodo": "RSS",
    "url": "https://actualidad.udla.cl/feed/",
    "revisadas": 12,
-   "filtradas": 1,
+   "filtradas": 5,
    "error": null
   },
   {
@@ -107,6 +107,190 @@
   }
  ],
  "noticias": [
+  {
+   "id": "286c5b6219b772eb",
+   "titulo": "UDLA realiza III Congreso Interuniversitario de Investigación en Enfermería",
+   "url": "https://actualidad.udla.cl/2026/12/udla-realiza-iii-congreso-interuniversitario-de-investigacion-en-enfermeria/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/12/WhatsApp-Image-2026-12-11-at-1.10.15-PM.jpeg",
+   "foto_buscada": true,
+   "fecha": "2026-12-11T20:08:34+00:00",
+   "visto": "2026-12-11T23:34:15.230223+00:00"
+  },
+  {
+   "id": "623f8d3157a6d744",
+   "titulo": "UDLA realiza IX Seminario Internacional de Investigación en Ciencias de la Actividad Física",
+   "url": "https://actualidad.udla.cl/2026/12/udla-realiza-ix-seminario-internacional-de-investigacion-en-ciencias-de-la-actividad-fisica/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/12/9bd2e15c-ba7a-4756-8a98-bec1974471fd.jpeg",
+   "foto_buscada": true,
+   "fecha": "2026-12-11T20:03:06+00:00",
+   "visto": "2026-12-11T23:34:15.230223+00:00"
+  },
+  {
+   "id": "9260dd817ba8c3d6",
+   "titulo": "Estudiante de Medicina UNAB presentó tres investigaciones en Congreso Chileno e Internacional de Cirugía",
+   "url": "https://noticias.unab.cl/estudiante-de-medicina-unab-presento-tres-investigaciones-en-congreso-chileno-e-internacional-de-cirugia/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Salud",
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/Tomas-Lillo-scaled.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-11T16:22:55+00:00",
+   "visto": "2026-12-11T23:34:15.230223+00:00"
+  },
+  {
+   "id": "43fb82f5af13aa18",
+   "titulo": "Investigadora UDLA fortalece proyecto Fondecyt sobre retroalimentación educativa en colaboración con universidad escocesa",
+   "url": "https://actualidad.udla.cl/2026/12/investigadora-udla-fondecyt-retroalimentacion-educativa/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Fondecyt",
+    "Alimentos",
+    "Investigación"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/12/Formacion-Inicial-Docente-683x1024.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-11T16:07:01+00:00",
+   "visto": "2026-12-11T23:34:15.230223+00:00"
+  },
+  {
+   "id": "242bdf280574bd7c",
+   "titulo": "Investigadoras de Michigan State University visitan Chile para conocer el Modelo Cognición en Movimiento de la UNAB",
+   "url": "https://noticias.unab.cl/investigadoras-de-michigan-state-university-visitan-chile-para-conocer-el-modelo-cognicion-en-movimiento-de-la-unab/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/jornadas-de-22Cognicion-en-Movimiento22_CRA002-2000x1333-1-e1797002899975.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-11T15:30:48+00:00",
+   "visto": "2026-12-11T23:34:15.230223+00:00"
+  },
+  {
+   "id": "f7c04c8d0145edf2",
+   "titulo": "Escuela de Emprendimiento Femenino Casablanca fortalece capacidades empresariales de mujeres emprendedoras de la comuna",
+   "url": "https://actualidad.udla.cl/2026/12/escuela-de-emprendimiento-femenino-casablanca-fortalece-capacidades-empresariales-de-mujeres-emprendedoras-de-la-comuna/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "Emprendimiento"
+   ],
+   "hashtags": [
+    "Emprendimiento"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/12/IMG_4986-1024x768.jpeg",
+   "foto_buscada": true,
+   "fecha": "2026-12-11T15:03:46+00:00",
+   "visto": "2026-12-11T23:34:15.230223+00:00"
+  },
+  {
+   "id": "025d698b09dfa3f3",
+   "titulo": "Cinco proyectos de alto impacto posicionan a UDLA en redes internacionales de investigación",
+   "url": "https://actualidad.udla.cl/2026/12/proyectos-investigacion-internacional-udla/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/12/YAKU-1024x614.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-11T14:26:47+00:00",
+   "visto": "2026-12-11T23:34:15.230223+00:00"
+  },
+  {
+   "id": "12dc64dcd43aff0b",
+   "titulo": "WOI Biobío 2026: UNAB formó parte de encuentro que reunió a mujeres líderes y jóvenes en torno a la innovación y tecnología",
+   "url": "https://noticias.unab.cl/woi-biobio-2026-unab-formo-parte-de-encuentro-que-reunio-a-mujeres-lideres-y-jovenes-en-torno-a-la-innovacion-y-tecnologia/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "Biobío",
+    "Innovación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/Conferencia-WOMEN-OPEN-INNOVATION-2327-700x467-1.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-11T14:10:08+00:00",
+   "visto": "2026-12-11T23:34:15.230223+00:00"
+  },
+  {
+   "id": "c8582c88e5800e4f",
+   "titulo": "Red de Mentores 3IE-USM cierra 2026 con Encuentro de Networking que congregó al ecosistema emprendedor",
+   "url": "https://3ie.usm.cl/red-de-mentores-3ie-usm-cierra-2026-con-encuentro-de-networking-que-congrego-al-ecosistema-emprendedor/",
+   "sigla": "3IE-USM",
+   "universidad": "Instituto 3IE (incubadora USM)",
+   "conce": false,
+   "categorias": [
+    "Emprendimiento"
+   ],
+   "hashtags": [
+    "Emprendimiento"
+   ],
+   "imagen": "https://3ie.usm.cl/wp-content/uploads/2026/12/Encuentro-Networking-Red-de-Mentores-3IE-USM-Vina-del-Mar-1-1024x683.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-11T14:06:35+00:00",
+   "visto": "2026-12-11T23:34:15.230223+00:00"
+  },
+  {
+   "id": "d81fa37e4837fe42",
+   "titulo": "Odontología UNAB obtuvo dos reconocimientos científicos en congreso internacional de Patología Oral en Argentina",
+   "url": "https://noticias.unab.cl/odontologia-unab-obtuvo-dos-reconocimientos-cientificos-en-congreso-internacional-de-patologia-oral-en-argentina/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/Patologia-Oral-1-scaled.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-11T13:16:39+00:00",
+   "visto": "2026-12-11T23:34:15.230223+00:00"
+  },
   {
    "id": "8b26b8b771bceab1",
    "titulo": "UdeC reconoce trayectorias estudiantiles en Hogares Universitarios y Comunidad Emprendedora",
