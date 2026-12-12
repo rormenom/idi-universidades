@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T23:34:15.230223+00:00",
+ "actualizado": "2026-12-12T14:50:37.612940+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -89,12 +89,12 @@
   },
   {
    "sigla": "3IE-USM",
-   "ok": true,
-   "metodo": "RSS",
-   "url": "https://3ie.usm.cl/feed/",
-   "revisadas": 10,
-   "filtradas": 8,
-   "error": null
+   "ok": false,
+   "metodo": null,
+   "url": null,
+   "revisadas": 0,
+   "filtradas": 0,
+   "error": "sin titulares"
   },
   {
    "sigla": "UCT-DIRITT",
