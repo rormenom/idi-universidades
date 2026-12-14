@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T23:50:05.648650+00:00",
+ "actualizado": "2026-12-14T14:11:09.256614+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -21,7 +21,7 @@
    "metodo": "RSS",
    "url": "https://noticias.ubiobio.cl/feed/",
    "revisadas": 20,
-   "filtradas": 3,
+   "filtradas": 4,
    "error": null
   },
   {
@@ -57,7 +57,7 @@
    "metodo": "RSS",
    "url": "https://noticias.unab.cl/feed/",
    "revisadas": 200,
-   "filtradas": 27,
+   "filtradas": 25,
    "error": null
   },
   {
@@ -107,6 +107,24 @@
   }
  ],
  "noticias": [
+  {
+   "id": "2a20c7a2eeafbd72",
+   "titulo": "Investigación, colaboración y cosmología marcaron encuentro anual del Doctorado en Ciencias Físicas UBB–UNAP",
+   "url": "https://noticias.ubiobio.cl/2026/12/14/investigacion-colaboracion-y-cosmologia-marcaron-encuentro-anual-del-doctorado-en-ciencias-fisicas-ubb-unap/",
+   "sigla": "UBB",
+   "universidad": "Universidad del Bío-Bío",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.ubiobio.cl/wp-content/uploads//2026/12/1-1080x719.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-14T12:39:39+00:00",
+   "visto": "2026-12-14T14:11:09.256614+00:00"
+  },
   {
    "id": "286c5b6219b772eb",
    "titulo": "UDLA realiza III Congreso Interuniversitario de Investigación en Enfermería",
