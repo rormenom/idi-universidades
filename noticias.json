@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T14:11:09.256614+00:00",
+ "actualizado": "2026-12-15T11:28:55.993817+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -12,7 +12,7 @@
    "metodo": "RSS",
    "url": "https://noticias.udec.cl/feed/",
    "revisadas": 10,
-   "filtradas": 1,
+   "filtradas": 2,
    "error": null
   },
   {
@@ -21,7 +21,7 @@
    "metodo": "RSS",
    "url": "https://noticias.ubiobio.cl/feed/",
    "revisadas": 20,
-   "filtradas": 4,
+   "filtradas": 2,
    "error": null
   },
   {
@@ -30,7 +30,7 @@
    "metodo": "RSS",
    "url": "https://ucsc.cl/medios-ucsc/noticias/feed/",
    "revisadas": 10,
-   "filtradas": 1,
+   "filtradas": 2,
    "error": null
   },
   {
@@ -39,7 +39,7 @@
    "metodo": "RSS",
    "url": "https://www.udd.cl/feed/",
    "revisadas": 9,
-   "filtradas": 3,
+   "filtradas": 4,
    "error": null
   },
   {
@@ -57,7 +57,7 @@
    "metodo": "RSS",
    "url": "https://noticias.unab.cl/feed/",
    "revisadas": 200,
-   "filtradas": 25,
+   "filtradas": 26,
    "error": null
   },
   {
@@ -75,7 +75,7 @@
    "metodo": "RSS",
    "url": "https://actualidad.udla.cl/feed/",
    "revisadas": 12,
-   "filtradas": 5,
+   "filtradas": 6,
    "error": null
   },
   {
@@ -107,6 +107,157 @@
   }
  ],
  "noticias": [
+  {
+   "id": "6df725518a3ad7a5",
+   "titulo": "UCSC se adjudica FONDEQUIP para monitoreo autónomo de cuerpos de agua",
+   "url": "https://ucsc.cl/medios-ucsc/noticias/2026/12/ucsc-se-adjudica-fondequip-para-monitoreo-autonomo-de-cuerpos-de-agua/",
+   "sigla": "UCSC",
+   "universidad": "Universidad Católica de la Santísima Concepción",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Agua",
+    "Investigación"
+   ],
+   "imagen": "https://media.ucsc.cl/uploads/2026/12/FONDEQUIP-scaled.jpg?class=full",
+   "foto_buscada": true,
+   "fecha": "2026-12-14T23:05:51+00:00",
+   "visto": "2026-12-15T11:28:55.993817+00:00"
+  },
+  {
+   "id": "f0a2bac203670da6",
+   "titulo": "Estudiantes de Alto Hospicio y Santiago se coronan ganadores del concurso Impacto Emprendedor 2026",
+   "url": "https://www.udd.cl/noticias/2026/12/14/estudiantes-de-alto-hospicio-y-santiago-se-coronan-ganadores-del-concurso-impacto-emprendedor-2026/",
+   "sigla": "UDD",
+   "universidad": "Universidad del Desarrollo",
+   "conce": true,
+   "categorias": [
+    "Emprendimiento"
+   ],
+   "hashtags": [
+    "Emprendimiento"
+   ],
+   "imagen": "https://www.udd.cl/wp-content/uploads/2026/12/5_emprendimiento_escolar_vst-0554-960x640.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-14T21:22:16+00:00",
+   "visto": "2026-12-15T11:28:55.993817+00:00"
+  },
+  {
+   "id": "212b7337a6bac840",
+   "titulo": "Estudiantes de Informática y Ciberseguridad UNAB presentaron proyectos de innovación en EXPOTIC 2026",
+   "url": "https://noticias.unab.cl/estudiantes-de-informatica-y-ciberseguridad-unab-presentaron-proyectos-de-innovacion-en-expotic-2026/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "Innovación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/IMG_5715-1.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-14T19:49:57+00:00",
+   "visto": "2026-12-15T11:28:55.993817+00:00"
+  },
+  {
+   "id": "56845d0c0efdef80",
+   "titulo": "Fondos Acelera Tech buscan acelerar el desarrollo de tecnologías surgidas de investigaciones UdeC",
+   "url": "https://noticias.udec.cl/fondos-acelera-tech-buscan-acelerar-el-desarrollo-de-tecnologias-surgidas-de-investigaciones-udec/",
+   "sigla": "UdeC",
+   "universidad": "Universidad de Concepción",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.udec.cl/app/uploads/2026/12/Captura-de-pantalla-2026-12-14-a-las-4.36.45-p.-m-e1797277002295-1200x630.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-14T19:39:32+00:00",
+   "visto": "2026-12-15T11:28:55.993817+00:00"
+  },
+  {
+   "id": "cc6063b0b724c474",
+   "titulo": "Director del Doctorado en Ciencia de Datos e Inteligencia Artificial aborda en EmolTV los desafíos y oportunidades de esta tecnología en la industria",
+   "url": "https://actualidad.udla.cl/2026/12/director-del-doctorado-en-ciencia-de-datos-e-inteligencia-artificial-aborda-en-emoltv-los-desafios-y-oportunidades-de-esta-tecnologia-en-la-industria/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "IA",
+    "Investigación"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/12/MG_6463-copia-1024x739.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-14T19:33:40+00:00",
+   "visto": "2026-12-15T11:28:55.993817+00:00"
+  },
+  {
+   "id": "f9a0563f895a7b8b",
+   "titulo": "Instituto de Ecología y Biodiversidad conmemora 20 años de investigación y colaboración científica",
+   "url": "https://noticias.udec.cl/instituto-de-ecologia-y-biodiversidad-conmemora-20-anos-de-investigacion-y-colaboracion-cientifica/",
+   "sigla": "UdeC",
+   "universidad": "Universidad de Concepción",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "MedioAmbiente",
+    "Investigación"
+   ],
+   "imagen": "https://noticias.udec.cl/app/uploads/2026/12/Captura-de-pantalla-2026-12-14-a-las-1.34.43-p.-m-e1797266933447-1200x630.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-14T17:19:20+00:00",
+   "visto": "2026-12-15T11:28:55.993817+00:00"
+  },
+  {
+   "id": "847069c2b8e0b149",
+   "titulo": "UNAB acerca ciencia, innovación y emprendimiento a la ciudadanía en festival en Plaza Ñuñoa",
+   "url": "https://noticias.unab.cl/unab-acerca-ciencia-innovacion-y-emprendimiento-a-la-ciudadania-en-festival-en-plaza-nunoa/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "Innovación y transferencia",
+    "Emprendimiento"
+   ],
+   "hashtags": [
+    "Emprendimiento",
+    "Innovación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/Feria-FIIEM-2026-EBCT-Night_CRA17-2000x1333-1-1.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-14T16:13:56+00:00",
+   "visto": "2026-12-15T11:28:55.993817+00:00"
+  },
+  {
+   "id": "cafd56c19d1ac89f",
+   "titulo": "Docentes de Geología UNAB Concepción fortalecen vínculos científicos y académicos con instituciones mineras de China",
+   "url": "https://noticias.unab.cl/docentes-de-geologia-unab-concepcion-fortalecen-vinculos-cientificos-y-academicos-con-instituciones-mineras-de-china/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Minería",
+    "Educación",
+    "Biobío"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2025/03/silvio-casadio-e1742842628383.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-14T15:04:19+00:00",
+   "visto": "2026-12-15T11:28:55.993817+00:00"
+  },
   {
    "id": "2a20c7a2eeafbd72",
    "titulo": "Investigación, colaboración y cosmología marcaron encuentro anual del Doctorado en Ciencias Físicas UBB–UNAP",
