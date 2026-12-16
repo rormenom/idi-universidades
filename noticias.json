@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T05:57:47.121910+00:00",
+ "actualizado": "2026-12-16T17:16:11.654513+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -21,7 +21,7 @@
    "metodo": "RSS",
    "url": "https://noticias.ubiobio.cl/feed/",
    "revisadas": 20,
-   "filtradas": 2,
+   "filtradas": 3,
    "error": null
   },
   {
@@ -30,7 +30,7 @@
    "metodo": "RSS",
    "url": "https://ucsc.cl/medios-ucsc/noticias/feed/",
    "revisadas": 10,
-   "filtradas": 1,
+   "filtradas": 0,
    "error": null
   },
   {
@@ -39,7 +39,7 @@
    "metodo": "RSS",
    "url": "https://www.udd.cl/feed/",
    "revisadas": 9,
-   "filtradas": 4,
+   "filtradas": 3,
    "error": null
   },
   {
@@ -57,7 +57,7 @@
    "metodo": "RSS",
    "url": "https://noticias.unab.cl/feed/",
    "revisadas": 200,
-   "filtradas": 28,
+   "filtradas": 27,
    "error": null
   },
   {
@@ -75,7 +75,7 @@
    "metodo": "RSS",
    "url": "https://actualidad.udla.cl/feed/",
    "revisadas": 12,
-   "filtradas": 5,
+   "filtradas": 3,
    "error": null
   },
   {
@@ -93,7 +93,7 @@
    "metodo": "RSS",
    "url": "https://3ie.usm.cl/feed/",
    "revisadas": 10,
-   "filtradas": 8,
+   "filtradas": 9,
    "error": null
   },
   {
@@ -107,6 +107,80 @@
   }
  ],
  "noticias": [
+  {
+   "id": "d5e52f91ebc38e88",
+   "titulo": "Startup 3IE-USM crea innovadora ropa de lactancia con cierres invisibles",
+   "url": "https://3ie.usm.cl/startup-3ie-usm-crea-innovadora-ropa-de-lactancia-con-cierres-invisibles/",
+   "sigla": "3IE-USM",
+   "universidad": "Instituto 3IE (incubadora USM)",
+   "conce": false,
+   "categorias": [
+    "Emprendimiento"
+   ],
+   "hashtags": [
+    "Startups",
+    "Emprendimiento"
+   ],
+   "imagen": "https://3ie.usm.cl/wp-content/uploads/2026/12/Freethemama-Startup-3IE-3-edited-1024x543.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-16T15:50:45+00:00",
+   "visto": "2026-12-16T17:16:11.654513+00:00"
+  },
+  {
+   "id": "4967d296cfa73659",
+   "titulo": "UBB aprueba Política de Ciencia Abierta y fortalece su compromiso con una investigación científica al servicio de la sociedad",
+   "url": "https://noticias.ubiobio.cl/2026/12/16/ubb-aprueba-politica-de-ciencia-abierta-y-fortalece-su-compromiso-con-una-investigacion-cientifica-al-servicio-de-la-sociedad/",
+   "sigla": "UBB",
+   "universidad": "Universidad del Bío-Bío",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.ubiobio.cl/wp-content/uploads//2026/12/portada-nota-1.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-16T15:30:47+00:00",
+   "visto": "2026-12-16T17:16:11.654513+00:00"
+  },
+  {
+   "id": "b7e6c33e37cf715d",
+   "titulo": "Conecta3 del Instituto 3IE-USM define ganadores tras la realización de su Pitch Day",
+   "url": "https://3ie.usm.cl/conecta3-del-instituto-3ie-usm-define-ganadores-tras-la-realizacion-de-su-pitch-day/",
+   "sigla": "3IE-USM",
+   "universidad": "Instituto 3IE (incubadora USM)",
+   "conce": false,
+   "categorias": [
+    "Emprendimiento"
+   ],
+   "hashtags": [
+    "Startups",
+    "Emprendimiento"
+   ],
+   "imagen": "https://3ie.usm.cl/wp-content/uploads/2026/12/Pitch-day-1-819x1024.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-16T14:33:43+00:00",
+   "visto": "2026-12-16T17:16:11.654513+00:00"
+  },
+  {
+   "id": "35d2cb8b7d2e3a4f",
+   "titulo": "De mascota a especie invasora: Investigadores proponen medidas para prevenir la expansión de la tortuga de orejas rojas en Chile",
+   "url": "https://noticias.udec.cl/de-mascota-a-especie-invasora-investigadores-proponen-medidas-para-prevenir-la-expansion-de-la-tortuga-de-orejas-rojas-en-chile/",
+   "sigla": "UdeC",
+   "universidad": "Universidad de Concepción",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.udec.cl/app/uploads/2023/09/Tortuga-de-Orejas-Rojas_SBA_1.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-16T13:55:15+00:00",
+   "visto": "2026-12-16T17:16:11.654513+00:00"
+  },
   {
    "id": "e53d68590314500f",
    "titulo": "Mega | Académico ISP UNAB aborda retrasos en el pago de licencias maternales",
@@ -425,6 +499,24 @@
    "visto": "2026-12-11T23:34:15.230223+00:00"
   },
   {
+   "id": "62d72b2383b3c4ba",
+   "titulo": "UDD acogió el XII Congreso de la Sociedad Científica de Psicología de Chile",
+   "url": "https://www.udd.cl/noticias/2026/12/11/udd-acogio-el-xii-congreso-de-la-sociedad-cientifica-de-psicologia-de-chile/",
+   "sigla": "UDD",
+   "universidad": "Universidad del Desarrollo",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://www.udd.cl/wp-content/uploads/2026/12/whatsapp-image-2026-12-10-at-10-35-22-am-1-960x720.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-11T15:23:07+00:00",
+   "visto": "2026-12-16T17:16:11.654513+00:00"
+  },
+  {
    "id": "f7c04c8d0145edf2",
    "titulo": "Escuela de Emprendimiento Femenino Casablanca fortalece capacidades empresariales de mujeres emprendedoras de la comuna",
    "url": "https://actualidad.udla.cl/2026/12/escuela-de-emprendimiento-femenino-casablanca-fortalece-capacidades-empresariales-de-mujeres-emprendedoras-de-la-comuna/",
@@ -492,7 +584,7 @@
    "hashtags": [
     "Emprendimiento"
    ],
-   "imagen": "https://3ie.usm.cl/wp-content/uploads/2026/12/Encuentro-Networking-Red-de-Mentores-3IE-USM-Vina-del-Mar-1-1024x683.jpg",
+   "imagen": "https://3ie.usm.cl/wp-content/uploads/2026/12/Encuentro-Networking-Red-de-Mentores-3IE-USM-Vina-del-Mar-1-edited-1024x551.jpg",
    "foto_buscada": true,
    "fecha": "2026-12-11T14:06:35+00:00",
    "visto": "2026-12-11T23:34:15.230223+00:00"
