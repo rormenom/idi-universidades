@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T11:28:55.993817+00:00",
+ "actualizado": "2026-12-16T05:57:47.121910+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -30,7 +30,7 @@
    "metodo": "RSS",
    "url": "https://ucsc.cl/medios-ucsc/noticias/feed/",
    "revisadas": 10,
-   "filtradas": 2,
+   "filtradas": 1,
    "error": null
   },
   {
@@ -57,7 +57,7 @@
    "metodo": "RSS",
    "url": "https://noticias.unab.cl/feed/",
    "revisadas": 200,
-   "filtradas": 26,
+   "filtradas": 28,
    "error": null
   },
   {
@@ -75,7 +75,7 @@
    "metodo": "RSS",
    "url": "https://actualidad.udla.cl/feed/",
    "revisadas": 12,
-   "filtradas": 6,
+   "filtradas": 5,
    "error": null
   },
   {
@@ -107,6 +107,61 @@
   }
  ],
  "noticias": [
+  {
+   "id": "e53d68590314500f",
+   "titulo": "Mega | Académico ISP UNAB aborda retrasos en el pago de licencias maternales",
+   "url": "https://noticias.unab.cl/mega-academico-isp-unab-aborda-retrasos-en-el-pago-de-licencias-maternales/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "TransferenciaTecnológica",
+    "Innovación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2025/09/MANUEL-INOSTROZA_CC_73721-800x533-1.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-15T17:15:39+00:00",
+   "visto": "2026-12-16T05:57:47.121910+00:00"
+  },
+  {
+   "id": "fce789db290cef9b",
+   "titulo": "Dr. Anthony Hollenberg abordó los avances en investigación sobre hormonas tiroideas en UNAB",
+   "url": "https://noticias.unab.cl/dr-anthony-hollenberg-abordo-los-avances-en-investigacion-sobre-hormonas-tiroideas-en-unab/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/Charla-internacional-del-Dr.-Anthony-Hollenberg_CRA029-700x467-1.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-15T16:43:17+00:00",
+   "visto": "2026-12-16T05:57:47.121910+00:00"
+  },
+  {
+   "id": "14c3c92a2bc20827",
+   "titulo": "Científicos de UNAB e Instituto Ckelar recopilan nuevos antecedentes de un volcán escondido bajo hielo",
+   "url": "https://noticias.unab.cl/cientificos-de-unab-e-instituto-ckelar-recopilan-nuevos-antecedentes-de-un-volcan-escondido-bajo-hielo/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/Southern_Patagonian_Ice_Field_NASA-1-1.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-15T12:30:45+00:00",
+   "visto": "2026-12-16T05:57:47.121910+00:00"
+  },
   {
    "id": "6df725518a3ad7a5",
    "titulo": "UCSC se adjudica FONDEQUIP para monitoreo autónomo de cuerpos de agua",
