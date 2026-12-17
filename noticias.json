@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T19:01:37.292790+00:00",
+ "actualizado": "2026-12-17T23:38:53.701316+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -12,7 +12,7 @@
    "metodo": "RSS",
    "url": "https://noticias.udec.cl/feed/",
    "revisadas": 10,
-   "filtradas": 1,
+   "filtradas": 0,
    "error": null
   },
   {
@@ -39,7 +39,7 @@
    "metodo": "RSS",
    "url": "https://www.udd.cl/feed/",
    "revisadas": 9,
-   "filtradas": 3,
+   "filtradas": 2,
    "error": null
   },
   {
@@ -89,12 +89,12 @@
   },
   {
    "sigla": "3IE-USM",
-   "ok": true,
-   "metodo": "RSS",
-   "url": "https://3ie.usm.cl/feed/",
-   "revisadas": 10,
-   "filtradas": 9,
-   "error": null
+   "ok": false,
+   "metodo": null,
+   "url": null,
+   "revisadas": 0,
+   "filtradas": 0,
+   "error": "sin titulares"
   },
   {
    "sigla": "UCT-DIRITT",
@@ -107,6 +107,24 @@
   }
  ],
  "noticias": [
+  {
+   "id": "d28fec9e5f6c8396",
+   "titulo": "Investigación con impacto social: estudiantes de Terapia Ocupacional UNAB presentan más de 14 estudios centrados en las necesidades de la comunidad",
+   "url": "https://noticias.unab.cl/investigacion-con-impacto-social-estudiantes-de-terapia-ocupacional-unab-presentan-mas-de-14-estudios-centrados-en-las-necesidades-de-la-comunidad/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/Seminario-TO-4-scaled-e1797534094766.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-17T19:05:00+00:00",
+   "visto": "2026-12-17T23:38:53.701316+00:00"
+  },
   {
    "id": "e28f03e34561f36d",
    "titulo": "Acortar las brechas de aprendizajes exige conectar la investigación con las aulas",
