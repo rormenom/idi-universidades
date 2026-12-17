@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T17:16:11.654513+00:00",
+ "actualizado": "2026-12-17T00:07:05.484434+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -12,7 +12,7 @@
    "metodo": "RSS",
    "url": "https://noticias.udec.cl/feed/",
    "revisadas": 10,
-   "filtradas": 2,
+   "filtradas": 1,
    "error": null
   },
   {
@@ -75,7 +75,7 @@
    "metodo": "RSS",
    "url": "https://actualidad.udla.cl/feed/",
    "revisadas": 12,
-   "filtradas": 3,
+   "filtradas": 4,
    "error": null
   },
   {
@@ -107,6 +107,78 @@
   }
  ],
  "noticias": [
+  {
+   "id": "7034890137fd5523",
+   "titulo": "Estudiante de doctorado UNAB y académica de Enfermería obtienen segundo lugar en la 3.ª Jornada de Enfermería Intercultural",
+   "url": "https://noticias.unab.cl/estudiante-de-doctorado-unab-y-academica-de-enfermeria-obtienen-segundo-lugar-en-la-3-a-jornada-de-enfermeria-intercultural/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/Katiuska-y-Tania-2-e1797458382701.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-16T22:07:10+00:00",
+   "visto": "2026-12-17T00:07:05.484434+00:00"
+  },
+  {
+   "id": "db392a8d70e04eca",
+   "titulo": "Académica UDLA fortalece la investigación internacional con presentaciones en Reino Unido y España",
+   "url": "https://actualidad.udla.cl/2026/12/academica-udla-fortalece-la-investigacion-internacional-con-presentaciones-en-reino-unido-y-espana/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/12/IMG_4095-scaled.jpeg",
+   "foto_buscada": true,
+   "fecha": "2026-12-16T19:05:07+00:00",
+   "visto": "2026-12-17T00:07:05.484434+00:00"
+  },
+  {
+   "id": "8b6b90c3392eb396",
+   "titulo": "Escuela de Terapia Ocupacional UDLA comparte experiencia de innovación curricular en libro sobre desarrollo de carrera y empleabilidad",
+   "url": "https://actualidad.udla.cl/2026/12/escuela-de-terapia-ocupacional-udla-comparte-experiencia-de-innovacion-curricular-en-libro-sobre-desarrollo-de-carrera-y-empleabilidad/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "Innovación"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/12/OCIDES-2-scaled.jpeg",
+   "foto_buscada": true,
+   "fecha": "2026-12-16T18:56:28+00:00",
+   "visto": "2026-12-17T00:07:05.484434+00:00"
+  },
+  {
+   "id": "c536081fe059e402",
+   "titulo": "Escuela de Obstetricia y Puericultura UDLA obtiene segundo lugar en categoría Innovación de Sochisim 2026",
+   "url": "https://actualidad.udla.cl/2026/12/escuela-de-obstetricia-y-puericultura-udla-obtiene-segundo-lugar-en-categoria-innovacion-de-sochisim-2026/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "Innovación"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/12/WhatsApp-Image-2026-11-30-at-12.50.04-PM-1.jpeg",
+   "foto_buscada": true,
+   "fecha": "2026-12-16T18:44:09+00:00",
+   "visto": "2026-12-17T00:07:05.484434+00:00"
+  },
   {
    "id": "d5e52f91ebc38e88",
    "titulo": "Startup 3IE-USM crea innovadora ropa de lactancia con cierres invisibles",
