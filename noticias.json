@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T13:09:23.759498+00:00",
+ "actualizado": "2026-12-17T19:01:37.292790+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -30,7 +30,7 @@
    "metodo": "RSS",
    "url": "https://ucsc.cl/medios-ucsc/noticias/feed/",
    "revisadas": 10,
-   "filtradas": 0,
+   "filtradas": 1,
    "error": null
   },
   {
@@ -57,7 +57,7 @@
    "metodo": "RSS",
    "url": "https://noticias.unab.cl/feed/",
    "revisadas": 200,
-   "filtradas": 27,
+   "filtradas": 29,
    "error": null
   },
   {
@@ -107,6 +107,98 @@
   }
  ],
  "noticias": [
+  {
+   "id": "e28f03e34561f36d",
+   "titulo": "Acortar las brechas de aprendizajes exige conectar la investigación con las aulas",
+   "url": "https://ucsc.cl/medios-ucsc/noticias/2026/12/acortar-las-brechas-de-aprendizajes-exige-conectar-la-investigacion-con-las-aulas/",
+   "sigla": "UCSC",
+   "universidad": "Universidad Católica de la Santísima Concepción",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://media.ucsc.cl/uploads/2026/12/4-10.jpg?class=full",
+   "foto_buscada": true,
+   "fecha": "2026-12-17T18:52:58+00:00",
+   "visto": "2026-12-17T19:01:37.292790+00:00"
+  },
+  {
+   "id": "e2a9560a9e485ba9",
+   "titulo": "UNAB y Club Peruano reúnen a estudiantes y emprendedores en jornada de gastronomía, hotelería y servicio",
+   "url": "https://noticias.unab.cl/unab-y-club-peruano-reunen-a-estudiantes-y-emprendedores-en-jornada-de-gastronomia-hoteleria-y-servicio/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "Emprendimiento"
+   ],
+   "hashtags": [
+    "Emprendimiento",
+    "Astronomía"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/DSC3178-1-1.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-17T16:44:53+00:00",
+   "visto": "2026-12-17T19:01:37.292790+00:00"
+  },
+  {
+   "id": "31c2cf187dfca860",
+   "titulo": "Académicos de Chile y Francia desarrollan investigación sobre educación y políticas públicas en UDLA",
+   "url": "https://actualidad.udla.cl/2026/12/educacion-politicas-publicas-investigacion-chile-francia-udla/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Educación",
+    "Investigación"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/12/educacion-politicas-publicas-udla-img-9064-1024x683.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-17T15:45:03+00:00",
+   "visto": "2026-12-17T19:01:37.292790+00:00"
+  },
+  {
+   "id": "832b32c692727ce9",
+   "titulo": "EMOL | Investigador alerta sobre posible presencia de tiburones blancos en costas chilenas durante el verano por El Niño",
+   "url": "https://noticias.unab.cl/emol-investigador-alerta-sobre-posible-presencia-de-tiburones-blancos-en-costas-chilenas-durante-el-verano-por-el-nino/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2025/08/Jorge-Sanchez-foto.jpeg",
+   "foto_buscada": true,
+   "fecha": "2026-12-17T13:33:38+00:00",
+   "visto": "2026-12-17T19:01:37.292790+00:00"
+  },
+  {
+   "id": "d98436b425d5b2ee",
+   "titulo": "Académica y estudiante del Doctorado en Ciencia de Enfermería UNAB del IICS obtienen primeros lugares en congreso internacional de la UFRO",
+   "url": "https://noticias.unab.cl/academica-y-estudiante-del-doctorado-en-ciencia-de-enfermeria-unab-del-iics-obtienen-primeros-lugares-en-congreso-internacional-de-la-ufro/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/Estudiantes-y-organizacion-1-e1797512929446.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-17T13:16:48+00:00",
+   "visto": "2026-12-17T19:01:37.292790+00:00"
+  },
   {
    "id": "7034890137fd5523",
    "titulo": "Estudiante de doctorado UNAB y académica de Enfermería obtienen segundo lugar en la 3.ª Jornada de Enfermería Intercultural",
