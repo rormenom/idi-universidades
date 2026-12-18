@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T12:50:00.207121+00:00",
+ "actualizado": "2026-12-18T18:56:48.229659+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -39,7 +39,7 @@
    "metodo": "RSS",
    "url": "https://www.udd.cl/feed/",
    "revisadas": 9,
-   "filtradas": 2,
+   "filtradas": 1,
    "error": null
   },
   {
@@ -57,7 +57,7 @@
    "metodo": "RSS",
    "url": "https://noticias.unab.cl/feed/",
    "revisadas": 200,
-   "filtradas": 29,
+   "filtradas": 30,
    "error": null
   },
   {
@@ -75,7 +75,7 @@
    "metodo": "RSS",
    "url": "https://actualidad.udla.cl/feed/",
    "revisadas": 12,
-   "filtradas": 4,
+   "filtradas": 2,
    "error": null
   },
   {
@@ -107,6 +107,42 @@
   }
  ],
  "noticias": [
+  {
+   "id": "0b40c49b0a5c7cc0",
+   "titulo": "Investigación UNAB analiza cómo los entornos urbanos inciden en el bienestar de niños y niñas",
+   "url": "https://noticias.unab.cl/investigacion-unab-analiza-como-los-entornos-urbanos-inciden-en-el-bienestar-de-ninos-y-ninas/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/WhatsApp-Image-2026-12-16-at-15.20.33-1-scaled.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-18T18:13:34+00:00",
+   "visto": "2026-12-18T18:56:48.229659+00:00"
+  },
+  {
+   "id": "044e8bc04002d987",
+   "titulo": "Académico investigador de Derecho UDLA publica artículo sobre la conmoriencia en revista internacional indexada en Scopus",
+   "url": "https://actualidad.udla.cl/2026/12/academico-investigador-de-derecho-udla-publica-articulo-sobre-la-conmoriencia-en-revista-internacional-indexada-en-scopus/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/12/loris.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-18T18:03:29+00:00",
+   "visto": "2026-12-18T18:56:48.229659+00:00"
+  },
   {
    "id": "2bed6f2369b03629",
    "titulo": "3IE-USM reúne a su Comunidad de Santiago en Encuentro de Networking lleno de camaradería",
