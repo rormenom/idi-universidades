@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T05:27:04.892810+00:00",
+ "actualizado": "2026-12-18T12:50:00.207121+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -21,7 +21,7 @@
    "metodo": "RSS",
    "url": "https://noticias.ubiobio.cl/feed/",
    "revisadas": 20,
-   "filtradas": 3,
+   "filtradas": 4,
    "error": null
   },
   {
@@ -107,6 +107,43 @@
   }
  ],
  "noticias": [
+  {
+   "id": "2bed6f2369b03629",
+   "titulo": "3IE-USM reúne a su Comunidad de Santiago en Encuentro de Networking lleno de camaradería",
+   "url": "https://3ie.usm.cl/3ie-usm-reune-a-su-comunidad-de-santiago-en-encuentro-de-networking-lleno-de-camaraderia/",
+   "sigla": "3IE-USM",
+   "universidad": "Instituto 3IE (incubadora USM)",
+   "conce": false,
+   "categorias": [
+    "Emprendimiento"
+   ],
+   "hashtags": [
+    "Emprendimiento"
+   ],
+   "imagen": "https://3ie.usm.cl/wp-content/uploads/2026/12/Encuentro-Networking-RDM-Santiago-1-edited-1024x432.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-18T12:10:08+00:00",
+   "visto": "2026-12-18T12:50:00.207121+00:00"
+  },
+  {
+   "id": "b7c8ef20fb24de58",
+   "titulo": "Investigador de la Universidad de Aston comparte con la UBB avances en valorización de biomasa y sostenibilidad ambiental",
+   "url": "https://noticias.ubiobio.cl/2026/12/18/investigador-de-la-universidad-de-aston-comparte-con-la-ubb-avances-en-valorizacion-de-biomasa-y-sostenibilidad-ambiental/",
+   "sigla": "UBB",
+   "universidad": "Universidad del Bío-Bío",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "MedioAmbiente",
+    "Investigación"
+   ],
+   "imagen": "https://noticias.ubiobio.cl/wp-content/uploads//2026/12/IMG_4830.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-18T11:05:41+00:00",
+   "visto": "2026-12-18T12:50:00.207121+00:00"
+  },
   {
    "id": "d28fec9e5f6c8396",
    "titulo": "Investigación con impacto social: estudiantes de Terapia Ocupacional UNAB presentan más de 14 estudios centrados en las necesidades de la comunidad",
