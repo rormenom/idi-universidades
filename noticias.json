@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T18:56:48.229659+00:00",
+ "actualizado": "2026-12-18T23:43:55.376119+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -57,7 +57,7 @@
    "metodo": "RSS",
    "url": "https://noticias.unab.cl/feed/",
    "revisadas": 200,
-   "filtradas": 30,
+   "filtradas": 31,
    "error": null
   },
   {
@@ -89,12 +89,12 @@
   },
   {
    "sigla": "3IE-USM",
-   "ok": true,
-   "metodo": "RSS",
-   "url": "https://3ie.usm.cl/feed/",
-   "revisadas": 10,
-   "filtradas": 9,
-   "error": null
+   "ok": false,
+   "metodo": null,
+   "url": null,
+   "revisadas": 0,
+   "filtradas": 0,
+   "error": "sin titulares"
   },
   {
    "sigla": "UCT-DIRITT",
@@ -107,6 +107,24 @@
   }
  ],
  "noticias": [
+  {
+   "id": "d2e101e516dc55f2",
+   "titulo": "Investigadores del CBIB UNAB visitan centros de investigación en Canadá con foco en laboratorios autónomos",
+   "url": "https://noticias.unab.cl/investigadores-del-cbib-unab-visitan-centros-de-investigacion-en-canada-con-foco-en-laboratorios-autonomos/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/Visita-labs-automatizados-1_800x533.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-18T19:46:51+00:00",
+   "visto": "2026-12-18T23:43:55.376119+00:00"
+  },
   {
    "id": "0b40c49b0a5c7cc0",
    "titulo": "Investigación UNAB analiza cómo los entornos urbanos inciden en el bienestar de niños y niñas",
