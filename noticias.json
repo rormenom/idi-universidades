@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T17:09:26.776760+00:00",
+ "actualizado": "2026-12-19T21:21:23.133068+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -71,12 +71,12 @@
   },
   {
    "sigla": "UDLA",
-   "ok": false,
-   "metodo": null,
-   "url": null,
-   "revisadas": 0,
-   "filtradas": 0,
-   "error": "HTTP 403"
+   "ok": true,
+   "metodo": "RSS",
+   "url": "https://actualidad.udla.cl/feed/",
+   "revisadas": 12,
+   "filtradas": 2,
+   "error": null
   },
   {
    "sigla": "USM",
