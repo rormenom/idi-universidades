@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T05:43:36.403098+00:00",
+ "actualizado": "2026-12-21T15:28:30.379316+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -21,7 +21,7 @@
    "metodo": "RSS",
    "url": "https://noticias.ubiobio.cl/feed/",
    "revisadas": 20,
-   "filtradas": 4,
+   "filtradas": 3,
    "error": null
   },
   {
@@ -30,7 +30,7 @@
    "metodo": "RSS",
    "url": "https://ucsc.cl/medios-ucsc/noticias/feed/",
    "revisadas": 10,
-   "filtradas": 1,
+   "filtradas": 0,
    "error": null
   },
   {
@@ -75,7 +75,7 @@
    "metodo": "RSS",
    "url": "https://actualidad.udla.cl/feed/",
    "revisadas": 12,
-   "filtradas": 2,
+   "filtradas": 3,
    "error": null
   },
   {
@@ -89,12 +89,12 @@
   },
   {
    "sigla": "3IE-USM",
-   "ok": false,
-   "metodo": null,
-   "url": null,
-   "revisadas": 0,
-   "filtradas": 0,
-   "error": "sin titulares"
+   "ok": true,
+   "metodo": "RSS",
+   "url": "https://3ie.usm.cl/feed/",
+   "revisadas": 10,
+   "filtradas": 9,
+   "error": null
   },
   {
    "sigla": "UCT-DIRITT",
@@ -107,6 +107,63 @@
   }
  ],
  "noticias": [
+  {
+   "id": "da5869c657381e72",
+   "titulo": "Seminario de la UCT reunió experiencias universitarias para analizar y visibilizar los avances de la innovación social y la sustentabilidad",
+   "url": "https://diritt.uct.cl/seminario-de-la-uct-reunio-experiencias-universitarias-para-analizar-y-visibilizar-los-avances-de-la-innovacion-social-y-la-sustentabilidad/",
+   "sigla": "UCT-DIRITT",
+   "universidad": "UCT, Innovación y Transferencia Tecnológica",
+   "conce": false,
+   "categorias": [
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "MedioAmbiente",
+    "Innovación"
+   ],
+   "imagen": null,
+   "foto_buscada": true,
+   "fecha": null,
+   "visto": "2026-12-21T15:28:30.379316+00:00"
+  },
+  {
+   "id": "9d64ea8c79626db3",
+   "titulo": "Exitosa gira tecnológica a Uruguay realizaron ganadores del programa Semillero 3IE-USM",
+   "url": "https://3ie.usm.cl/exitosa-gira-tecnologica-a-uruguay-realizaron-ganadores-del-programa-semillero-3ie-usm/",
+   "sigla": "3IE-USM",
+   "universidad": "Instituto 3IE (incubadora USM)",
+   "conce": false,
+   "categorias": [
+    "Emprendimiento"
+   ],
+   "hashtags": [
+    "Emprendimiento"
+   ],
+   "imagen": "https://3ie.usm.cl/wp-content/uploads/2026/12/Dia-2-ANII-020-edited-1024x780.jpeg",
+   "foto_buscada": true,
+   "fecha": "2026-12-21T15:11:16+00:00",
+   "visto": "2026-12-21T15:28:30.379316+00:00"
+  },
+  {
+   "id": "a73255b68f121c7c",
+   "titulo": "Director del Doctorado en Sostenibilidad Agropecuaria y Veterinaria aborda en EmolTV la importancia de la interdisciplinariedad frente a los desafíos del sector agropecuario",
+   "url": "https://actualidad.udla.cl/2026/12/director-del-doctorado-en-sostenibilidad-agropecuaria-y-veterinaria-aborda-en-emoltv-la-importancia-de-la-interdisciplinariedad-frente-a-los-desafios-del-sector-agropecuario/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "MedioAmbiente",
+    "Alimentos",
+    "Investigación"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/12/MG_9675-copia-1024x739.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-21T15:05:26+00:00",
+   "visto": "2026-12-21T15:28:30.379316+00:00"
+  },
   {
    "id": "d2e101e516dc55f2",
    "titulo": "Investigadores del CBIB UNAB visitan centros de investigación en Canadá con foco en laboratorios autónomos",
