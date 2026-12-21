@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T15:28:30.379316+00:00",
+ "actualizado": "2026-12-21T23:02:44.028563+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -12,7 +12,7 @@
    "metodo": "RSS",
    "url": "https://noticias.udec.cl/feed/",
    "revisadas": 10,
-   "filtradas": 0,
+   "filtradas": 2,
    "error": null
   },
   {
@@ -30,7 +30,7 @@
    "metodo": "RSS",
    "url": "https://ucsc.cl/medios-ucsc/noticias/feed/",
    "revisadas": 10,
-   "filtradas": 0,
+   "filtradas": 1,
    "error": null
   },
   {
@@ -39,7 +39,7 @@
    "metodo": "RSS",
    "url": "https://www.udd.cl/feed/",
    "revisadas": 9,
-   "filtradas": 1,
+   "filtradas": 0,
    "error": null
   },
   {
@@ -107,6 +107,62 @@
   }
  ],
  "noticias": [
+  {
+   "id": "02d4b9a2a6fa51aa",
+   "titulo": "Proyecto Belén impulsa emprendimientos de 25 mujeres con apoyo de la UCSC",
+   "url": "https://ucsc.cl/medios-ucsc/noticias/2026/12/proyecto-belen-impulsa-emprendimientos-de-25-mujeres-con-apoyo-de-la-ucsc/",
+   "sigla": "UCSC",
+   "universidad": "Universidad Católica de la Santísima Concepción",
+   "conce": true,
+   "categorias": [
+    "Emprendimiento"
+   ],
+   "hashtags": [
+    "Emprendimiento"
+   ],
+   "imagen": "https://media.ucsc.cl/uploads/2026/12/IMG_8036-scaled-e1797866559133.jpg?class=full",
+   "foto_buscada": true,
+   "fecha": "2026-12-21T20:45:02+00:00",
+   "visto": "2026-12-21T23:02:44.028563+00:00"
+  },
+  {
+   "id": "b35193ae2108a43e",
+   "titulo": "Seminario «Espacio y Defensa» conectó la investigación universitaria con los desafíos estratégicos del país",
+   "url": "https://noticias.udec.cl/seminario-espacio-y-defensa-conecto-la-investigacion-universitaria-con-los-desafios-estrategicos-del-pais/",
+   "sigla": "UdeC",
+   "universidad": "Universidad de Concepción",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.udec.cl/app/uploads/2026/12/Alejandro-Lopez-scaled-e1797863081149.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-21T18:40:56+00:00",
+   "visto": "2026-12-21T23:02:44.028563+00:00"
+  },
+  {
+   "id": "b3485c659de6e5d0",
+   "titulo": "Astronomía y recursos hídricos: investigadores UdeC serán parte de Congreso Futuro Biobío 2027",
+   "url": "https://noticias.udec.cl/astronomia-y-recursos-hidricos-investigadores-udec-seran-parte-de-congreso-futuro-biobio-2027/",
+   "sigla": "UdeC",
+   "universidad": "Universidad de Concepción",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Agua",
+    "Astronomía",
+    "Biobío"
+   ],
+   "imagen": "https://noticias.udec.cl/app/uploads/2026/01/Congreso-futuro-2026-Teatro-Biobio-13-scaled.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-21T15:37:00+00:00",
+   "visto": "2026-12-21T23:02:44.028563+00:00"
+  },
   {
    "id": "da5869c657381e72",
    "titulo": "Seminario de la UCT reunió experiencias universitarias para analizar y visibilizar los avances de la innovación social y la sustentabilidad",
