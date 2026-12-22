@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T15:53:57.560008+00:00",
+ "actualizado": "2026-12-22T21:29:07.543783+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -57,7 +57,7 @@
    "metodo": "RSS",
    "url": "https://noticias.unab.cl/feed/",
    "revisadas": 200,
-   "filtradas": 32,
+   "filtradas": 31,
    "error": null
   },
   {
@@ -107,6 +107,43 @@
   }
  ],
  "noticias": [
+  {
+   "id": "cc64c422081393b7",
+   "titulo": "Facultad de Economía y Negocios UNAB impartirá su primer programa de doctorado con énfasis en investigación con impacto global",
+   "url": "https://noticias.unab.cl/facultad-de-economia-y-negocios-unab-impartira-su-primer-programa-de-doctorado-con-enfasis-en-investigacion-con-impacto-global/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/10/Campus-Casona.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-22T20:14:54+00:00",
+   "visto": "2026-12-22T21:29:07.543783+00:00"
+  },
+  {
+   "id": "ad488015f4e548c5",
+   "titulo": "UBB proyecta cooperación científica con Brasil para enfrentar los desafíos territoriales del cambio climático",
+   "url": "https://noticias.ubiobio.cl/2026/12/22/ubb-proyecta-cooperacion-cientifica-con-brasil-para-enfrentar-los-desafios-territoriales-del-cambio-climatico/",
+   "sigla": "UBB",
+   "universidad": "Universidad del Bío-Bío",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "MedioAmbiente",
+    "Investigación"
+   ],
+   "imagen": "https://noticias.ubiobio.cl/wp-content/uploads//2026/12/Cuatro-personas-en-un-prado-1080x741.png",
+   "foto_buscada": true,
+   "fecha": "2026-12-22T20:07:39+00:00",
+   "visto": "2026-12-22T21:29:07.543783+00:00"
+  },
   {
    "id": "3d04ff733078a0d9",
    "titulo": "Estudiantes de Educación Física UNAB obtuvieron primer lugar en certamen científico internacional en Costa Rica",
