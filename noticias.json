@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T06:45:56.643692+00:00",
+ "actualizado": "2026-12-22T15:53:57.560008+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -57,7 +57,7 @@
    "metodo": "RSS",
    "url": "https://noticias.unab.cl/feed/",
    "revisadas": 200,
-   "filtradas": 31,
+   "filtradas": 32,
    "error": null
   },
   {
@@ -107,6 +107,25 @@
   }
  ],
  "noticias": [
+  {
+   "id": "3d04ff733078a0d9",
+   "titulo": "Estudiantes de Educación Física UNAB obtuvieron primer lugar en certamen científico internacional en Costa Rica",
+   "url": "https://noticias.unab.cl/estudiantes-de-educacion-fisica-unab-obtuvieron-primer-lugar-en-certamen-cientifico-internacional-en-costa-rica/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Educación",
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/Primer-Lugar-Educacion-Fisica-5.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-22T15:17:46+00:00",
+   "visto": "2026-12-22T15:53:57.560008+00:00"
+  },
   {
    "id": "02d4b9a2a6fa51aa",
    "titulo": "Proyecto Belén impulsa emprendimientos de 25 mujeres con apoyo de la UCSC",
