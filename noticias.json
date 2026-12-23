@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T11:30:18.191054+00:00",
+ "actualizado": "2026-12-23T19:00:38.009484+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -21,7 +21,7 @@
    "metodo": "RSS",
    "url": "https://noticias.ubiobio.cl/feed/",
    "revisadas": 20,
-   "filtradas": 3,
+   "filtradas": 4,
    "error": null
   },
   {
@@ -57,7 +57,7 @@
    "metodo": "RSS",
    "url": "https://noticias.unab.cl/feed/",
    "revisadas": 200,
-   "filtradas": 30,
+   "filtradas": 29,
    "error": null
   },
   {
@@ -75,7 +75,7 @@
    "metodo": "RSS",
    "url": "https://actualidad.udla.cl/feed/",
    "revisadas": 12,
-   "filtradas": 3,
+   "filtradas": 6,
    "error": null
   },
   {
@@ -107,6 +107,191 @@
   }
  ],
  "noticias": [
+  {
+   "id": "134fdcb932f3ed9c",
+   "titulo": "Investigación UDLA sobre trayectorias educativas en CFT estatales obtiene financiamiento CNA",
+   "url": "https://actualidad.udla.cl/2026/12/trayectorias-educativas-en-cft-estatales-udla-cna/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/09/FRANCISCA-BEROIZA.jpeg",
+   "foto_buscada": true,
+   "fecha": "2026-12-23T18:36:31+00:00",
+   "visto": "2026-12-23T19:00:38.009484+00:00"
+  },
+  {
+   "id": "f8a0f47d4c215fd9",
+   "titulo": "Programa piloto financia 33 proyectos de investigación de nuevos académicos y académicas",
+   "url": "https://noticias.udec.cl/programa-piloto-financia-33-proyectos-de-investigacion-de-nuevos-academicos-y-academicas/",
+   "sigla": "UdeC",
+   "universidad": "Universidad de Concepción",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.udec.cl/app/uploads/2026/12/VRID-Instalacion.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-23T18:24:48+00:00",
+   "visto": "2026-12-23T19:00:38.009484+00:00"
+  },
+  {
+   "id": "e08b4e297ca737c6",
+   "titulo": "Séptima Jornada de Investigación Interuniversitaria de Nutrición UDLA promueve el intercambio científico y la formación desde el pregrado",
+   "url": "https://actualidad.udla.cl/2026/12/septima-jornada-de-investigacion-interuniversitaria-de-nutricion-udla-promueve-el-intercambio-cientifico-y-la-formacion-desde-el-pregrado/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/12/WhatsApp-Image-2026-12-16-at-2.59.16-PM.jpeg",
+   "foto_buscada": true,
+   "fecha": "2026-12-23T17:38:01+00:00",
+   "visto": "2026-12-23T19:00:38.009484+00:00"
+  },
+  {
+   "id": "1ed14ae71ae06f87",
+   "titulo": "Doctorado en Bienestar Humano, Salud y Sociedad de UDLA se incorpora como Centro Miembro de CLACSO",
+   "url": "https://actualidad.udla.cl/2026/12/doctorado-en-bienestar-humano-salud-y-sociedad-de-udla-se-incorpora-como-centro-miembro-de-clacso/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Salud",
+    "Investigación"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/12/WhatsApp-Image-2026-12-23-at-2.11.26-PM-scaled.jpeg",
+   "foto_buscada": true,
+   "fecha": "2026-12-23T17:12:41+00:00",
+   "visto": "2026-12-23T19:00:38.009484+00:00"
+  },
+  {
+   "id": "6931abb9c1b5e8ca",
+   "titulo": "Revista Líderes Pedagógicos: la nueva publicación de divulgación científica que busca compartir las experiencias de aula",
+   "url": "https://noticias.udec.cl/revista-lideres-pedagogicos-la-nueva-publicacion-de-divulgacion-cientifica-que-busca-compartir-las-experiencias-de-aula/",
+   "sigla": "UdeC",
+   "universidad": "Universidad de Concepción",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.udec.cl/app/uploads/2026/12/Revista-Lideres-Pedagogicos-1200x630.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-23T16:56:16+00:00",
+   "visto": "2026-12-23T19:00:38.009484+00:00"
+  },
+  {
+   "id": "46ad602acc47c069",
+   "titulo": "Clínica Jurídica UNAB impulsa emprendimiento femenino en Maipú con activa participación de estudiantes de Derecho",
+   "url": "https://noticias.unab.cl/clinica-juridica-unab-impulsa-emprendimiento-femenino-en-maipu-con-activa-participacion-de-estudiantes-de-derecho/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "Emprendimiento"
+   ],
+   "hashtags": [
+    "Emprendimiento",
+    "Salud"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/CJ-19.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-23T14:59:13+00:00",
+   "visto": "2026-12-23T19:00:38.009484+00:00"
+  },
+  {
+   "id": "19ae4e8ae543bb21",
+   "titulo": "CRUCH Biobío-Ñuble y ASMAR articulan capacidades para impulsar proyectos de innovación tecnológica",
+   "url": "https://noticias.ubiobio.cl/2026/12/23/cruch-biobio-nuble-y-asmar-articulan-capacidades-para-impulsar-proyectos-de-innovacion-tecnologica/",
+   "sigla": "UBB",
+   "universidad": "Universidad del Bío-Bío",
+   "conce": true,
+   "categorias": [
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "Biobío",
+    "Innovación"
+   ],
+   "imagen": "https://noticias.ubiobio.cl/wp-content/uploads//2026/12/DESAFIOS-IDI-ASMAR-EN-UBB-50-1080x720.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-23T14:28:27+00:00",
+   "visto": "2026-12-23T19:00:38.009484+00:00"
+  },
+  {
+   "id": "8aa78ccf188aebe9",
+   "titulo": "Equipo PAIM de FACOM publica artículo científico sobre realidad virtual e innovación educativa en revista internacional Q1",
+   "url": "https://actualidad.udla.cl/2026/12/equipo-paim-de-facom-publica-articulo-cientifico-sobre-realidad-virtual-e-innovacion-educativa-en-revista-internacional-q1/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "I+D",
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "Investigación",
+    "Innovación"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/12/Felipe-von-Hausen-01-683x1024.jpeg",
+   "foto_buscada": true,
+   "fecha": "2026-12-23T13:49:15+00:00",
+   "visto": "2026-12-23T19:00:38.009484+00:00"
+  },
+  {
+   "id": "cba6f28bed8521f7",
+   "titulo": "Vicepresidente de Investigación y Director de servicios de datos en CSA Research realiza charla en UDLA",
+   "url": "https://actualidad.udla.cl/2026/12/vicepresidente-de-investigacion-y-director-de-servicios-de-datos-en-csa-research-realiza-charla-en-udla/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/12/02.png",
+   "foto_buscada": true,
+   "fecha": "2026-12-23T13:48:55+00:00",
+   "visto": "2026-12-23T19:00:38.009484+00:00"
+  },
+  {
+   "id": "ef9521b68ae3a203",
+   "titulo": "Académico de UDLA publica investigación sobre aprendizaje de lenguas extranjeras en revista científica internacional",
+   "url": "https://actualidad.udla.cl/2026/12/academico-de-udla-publica-investigacion-sobre-aprendizaje-de-lenguas-extranjeras-en-revista-cientifica-internacional/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/12/Felipe-Von-Hausen-02-768x1024-1.jpeg",
+   "foto_buscada": true,
+   "fecha": "2026-12-23T13:48:43+00:00",
+   "visto": "2026-12-23T19:00:38.009484+00:00"
+  },
   {
    "id": "cc64c422081393b7",
    "titulo": "Facultad de Economía y Negocios UNAB impartirá su primer programa de doctorado con énfasis en investigación con impacto global",
