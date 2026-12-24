@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T19:00:38.009484+00:00",
+ "actualizado": "2026-12-24T00:24:07.689401+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -21,7 +21,7 @@
    "metodo": "RSS",
    "url": "https://noticias.ubiobio.cl/feed/",
    "revisadas": 20,
-   "filtradas": 4,
+   "filtradas": 5,
    "error": null
   },
   {
@@ -57,7 +57,7 @@
    "metodo": "RSS",
    "url": "https://noticias.unab.cl/feed/",
    "revisadas": 200,
-   "filtradas": 29,
+   "filtradas": 30,
    "error": null
   },
   {
@@ -107,6 +107,137 @@
   }
  ],
  "noticias": [
+  {
+   "id": "17810240b393403d",
+   "titulo": "UNAB y Universidad de Edimburgo impulsan colaboración internacional en investigación y formación de postgrado",
+   "url": "https://noticias.unab.cl/unab-y-universidad-de-edimburgo-impulsan-colaboracion-internacional-en-investigacion-y-formacion-de-postgrado/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/UNAB-y-Universidad-de-Edimburgo-impulsan-colaboracion-internacional-en-investigacion-y-formacion-de-postgrado-4.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-23T21:59:44+00:00",
+   "visto": "2026-12-24T00:24:07.689401+00:00"
+  },
+  {
+   "id": "5e14774b6375f49c",
+   "titulo": "Orgullo UNAB | Ignacio Pizarro, cofundador de Flama Hub: “Para emprender, lo primero es identificar un problema real y aprender a vender la solución”",
+   "url": "https://noticias.unab.cl/orgullo-unab-ignacio-pizarro-cofundador-de-flama-hub/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "Emprendimiento"
+   ],
+   "hashtags": [
+    "Emprendimiento"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/Orgullo-UNAB-Ignacio-Pizarro-5-e1798061529160.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-23T21:33:53+00:00",
+   "visto": "2026-12-24T00:24:07.689401+00:00"
+  },
+  {
+   "id": "3537b6d703d96b95",
+   "titulo": "Semillero de Investigación de la Escuela de Educación Diferencial expone en las 30 Jornadas Nacionales de Educación Matemática",
+   "url": "https://actualidad.udla.cl/2026/12/educacion-diferencial-udla-investigacion-educacion-matematica/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Educación",
+    "Investigación"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/12/semillero-3-768x1024.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-23T21:02:43+00:00",
+   "visto": "2026-12-24T00:24:07.689401+00:00"
+  },
+  {
+   "id": "6c07c9f8207b2d0f",
+   "titulo": "UBB reunió a investigadores de Chile y el extranjero para dialogar sobre la genética y la conservación de la biodiversidad",
+   "url": "https://noticias.ubiobio.cl/2026/12/23/ubb-reunio-a-investigadores-de-chile-y-el-extranjero-para-dialogar-sobre-la-genetica-y-la-conservacion-de-la-biodiversidad/",
+   "sigla": "UBB",
+   "universidad": "Universidad del Bío-Bío",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "MedioAmbiente",
+    "Investigación"
+   ],
+   "imagen": "https://noticias.ubiobio.cl/wp-content/uploads//2026/12/IMG_8287-1080x720.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-23T20:09:28+00:00",
+   "visto": "2026-12-24T00:24:07.689401+00:00"
+  },
+  {
+   "id": "f2b6de034aa2b07a",
+   "titulo": "UBB y Hospital Las Higueras formalizaron convenio para fortalecer colaboración en investigación, innovación y formación",
+   "url": "https://noticias.ubiobio.cl/2026/12/23/ubb-y-hospital-las-higueras-suscriben-convenio-para-fortalecer-la-colaboracion-en-investigacion-innovacion-y-formacion/",
+   "sigla": "UBB",
+   "universidad": "Universidad del Bío-Bío",
+   "conce": true,
+   "categorias": [
+    "I+D",
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "Investigación",
+    "Innovación"
+   ],
+   "imagen": "https://noticias.ubiobio.cl/wp-content/uploads//2026/12/DSC_3921-1080x719.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-23T19:50:56+00:00",
+   "visto": "2026-12-24T00:24:07.689401+00:00"
+  },
+  {
+   "id": "f27c08a22ecd0252",
+   "titulo": "Facultad de Salud y Ciencias Sociales UDLA reúne a investigadores de todas sus escuelas y sedes para fortalecer su desarrollo científico",
+   "url": "https://actualidad.udla.cl/2026/12/facultad-de-salud-y-ciencias-sociales-udla-reune-a-investigadores-de-todas-sus-escuelas-y-sedes-para-fortalecer-su-desarrollo-cientifico/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Salud",
+    "Investigación"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/12/WhatsApp-Image-2026-12-23-at-4.34.40-PM-6.jpeg",
+   "foto_buscada": true,
+   "fecha": "2026-12-23T19:36:16+00:00",
+   "visto": "2026-12-24T00:24:07.689401+00:00"
+  },
+  {
+   "id": "a31a8fd4b0b50afb",
+   "titulo": "Estudiantes de Obstetricia UDLA presentan investigaciones y fortalecen su formación científica desde el pregrado",
+   "url": "https://actualidad.udla.cl/2026/12/estudiantes-de-obstetricia-udla-presentan-investigaciones-y-fortalecen-su-formacion-cientifica-desde-el-pregrado/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/12/WhatsApp-Image-2026-12-23-at-4.16.41-PM-2.jpeg",
+   "foto_buscada": true,
+   "fecha": "2026-12-23T19:19:13+00:00",
+   "visto": "2026-12-24T00:24:07.689401+00:00"
+  },
   {
    "id": "134fdcb932f3ed9c",
    "titulo": "Investigación UDLA sobre trayectorias educativas en CFT estatales obtiene financiamiento CNA",
