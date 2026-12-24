@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T08:53:40.342184+00:00",
+ "actualizado": "2026-12-24T17:17:08.197265+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -12,7 +12,7 @@
    "metodo": "RSS",
    "url": "https://noticias.udec.cl/feed/",
    "revisadas": 10,
-   "filtradas": 2,
+   "filtradas": 3,
    "error": null
   },
   {
@@ -57,7 +57,7 @@
    "metodo": "RSS",
    "url": "https://noticias.unab.cl/feed/",
    "revisadas": 200,
-   "filtradas": 30,
+   "filtradas": 31,
    "error": null
   },
   {
@@ -107,6 +107,97 @@
   }
  ],
  "noticias": [
+  {
+   "id": "d87c45c8272e51fe",
+   "titulo": "Académicos y estudiantes de Pedagogía en Inglés UNAB presentan investigaciones en Universidad de O’Higgins",
+   "url": "https://noticias.unab.cl/academicos-y-estudiantes-de-pedagogia-en-ingles-unab-presentan-investigaciones-en-universidad-de-ohiggins/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/image-1-e1798126089904.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-24T15:31:22+00:00",
+   "visto": "2026-12-24T17:17:08.197265+00:00"
+  },
+  {
+   "id": "8a27389201c46d86",
+   "titulo": "Premio Ada Byron 2026 reconocerá a mujeres por sus aportes científicos y tecnológicos",
+   "url": "https://noticias.unab.cl/premio-ada-byron-2026-reconocera-a-mujeres-por-sus-aportes-cientificos-y-tecnologicos/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2025/01/Premiacion-Ada-Byron44-800x533-1.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-24T14:56:14+00:00",
+   "visto": "2026-12-24T17:17:08.197265+00:00"
+  },
+  {
+   "id": "2624ae056e7af288",
+   "titulo": "Facultad de Ciencias de la Rehabilitación UNAB destaca avances en calidad e investigación este 2026",
+   "url": "https://noticias.unab.cl/facultad-de-ciencias-de-la-rehabilitacion-unab-destaca-avances-en-calidad-e-investigacion-este-2026/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/Cuenta-Publica-Facultad-Cs.-de-la-Rehabilitacion_CRA031-2000x1333-1-e1798122436857.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-24T14:40:01+00:00",
+   "visto": "2026-12-24T17:17:08.197265+00:00"
+  },
+  {
+   "id": "c3a416f79529d0b3",
+   "titulo": "Centros de investigación UdeC avanzan hacia una red de colaboración interdisciplinaria",
+   "url": "https://noticias.udec.cl/centros-de-investigacion-udec-avanzan-hacia-una-red-de-colaboracion-interdisciplinaria/",
+   "sigla": "UdeC",
+   "universidad": "Universidad de Concepción",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.udec.cl/app/uploads/2026/12/Red-de-Centros-UdeC-01-scaled.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-24T14:04:20+00:00",
+   "visto": "2026-12-24T17:17:08.197265+00:00"
+  },
+  {
+   "id": "2e4eb868fbd65e3a",
+   "titulo": "Sede Concepción premia a estudiantes destacados en rally de innovación organizado por UDLA",
+   "url": "https://actualidad.udla.cl/2026/12/sede-concepcion-premia-a-estudiantes-destacados-en-rally-de-innovacion-organizado-por-udla/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "Biobío",
+    "Innovación"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/12/Rally-12-1024x768.jpeg",
+   "foto_buscada": true,
+   "fecha": "2026-12-24T13:56:17+00:00",
+   "visto": "2026-12-24T17:17:08.197265+00:00"
+  },
   {
    "id": "17810240b393403d",
    "titulo": "UNAB y Universidad de Edimburgo impulsan colaboración internacional en investigación y formación de postgrado",
