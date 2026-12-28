@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T06:41:02.346627+00:00",
+ "actualizado": "2026-12-28T19:04:28.549816+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -30,7 +30,7 @@
    "metodo": "RSS",
    "url": "https://ucsc.cl/medios-ucsc/noticias/feed/",
    "revisadas": 10,
-   "filtradas": 1,
+   "filtradas": 0,
    "error": null
   },
   {
@@ -57,7 +57,7 @@
    "metodo": "RSS",
    "url": "https://noticias.unab.cl/feed/",
    "revisadas": 200,
-   "filtradas": 31,
+   "filtradas": 33,
    "error": null
   },
   {
@@ -75,7 +75,7 @@
    "metodo": "RSS",
    "url": "https://actualidad.udla.cl/feed/",
    "revisadas": 12,
-   "filtradas": 6,
+   "filtradas": 5,
    "error": null
   },
   {
@@ -89,12 +89,12 @@
   },
   {
    "sigla": "3IE-USM",
-   "ok": false,
-   "metodo": null,
-   "url": null,
-   "revisadas": 0,
-   "filtradas": 0,
-   "error": "sin titulares"
+   "ok": true,
+   "metodo": "RSS",
+   "url": "https://3ie.usm.cl/feed/",
+   "revisadas": 10,
+   "filtradas": 9,
+   "error": null
   },
   {
    "sigla": "UCT-DIRITT",
@@ -107,6 +107,61 @@
   }
  ],
  "noticias": [
+  {
+   "id": "195475ebd6896beb",
+   "titulo": "Radio Agricultura | Investigadora UNAB entrega consejos para vivir una vejez plena en Chile",
+   "url": "https://noticias.unab.cl/radio-agricultura-investigadora-unab-entrega-consejos-para-vivir-una-vejez-plena-en-chile/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2025/04/Alejandra-Araya-3-2000x1333-1.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-28T16:40:56+00:00",
+   "visto": "2026-12-28T19:04:28.549816+00:00"
+  },
+  {
+   "id": "485bdd0b5e3d2d39",
+   "titulo": "Estudiante de magíster UNAB presenta investigación sobre derechos humanos de la niñez en España y Chile",
+   "url": "https://noticias.unab.cl/estudiante-de-magister-unab-presenta-investigacion-sobre-derechos-humanos-de-la-ninez-en-espana-y-chile/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/WhatsApp-Image-2026-12-28-at-12.45.59-1-e1798472860687.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-28T15:49:21+00:00",
+   "visto": "2026-12-28T19:04:28.549816+00:00"
+  },
+  {
+   "id": "ef1bfe22065e05c9",
+   "titulo": "Terapia Ocupacional UNAB Concepción realizó jornada de divulgación científica con 11 investigaciones estudiantiles",
+   "url": "https://noticias.unab.cl/terapia-ocupacional-unab-concepcion-realizo-jornada-de-divulgacion-cientifica-con-11-investigaciones-estudiantiles/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Biobío",
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2024/11/Sede-Concepcion-UNAB.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-28T12:48:49+00:00",
+   "visto": "2026-12-28T19:04:28.549816+00:00"
+  },
   {
    "id": "d87c45c8272e51fe",
    "titulo": "Académicos y estudiantes de Pedagogía en Inglés UNAB presentan investigaciones en Universidad de O’Higgins",
