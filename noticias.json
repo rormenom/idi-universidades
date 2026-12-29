@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T12:35:46.337331+00:00",
+ "actualizado": "2026-12-29T21:14:26.945573+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -57,7 +57,7 @@
    "metodo": "RSS",
    "url": "https://noticias.unab.cl/feed/",
    "revisadas": 200,
-   "filtradas": 35,
+   "filtradas": 32,
    "error": null
   },
   {
@@ -75,7 +75,7 @@
    "metodo": "RSS",
    "url": "https://actualidad.udla.cl/feed/",
    "revisadas": 12,
-   "filtradas": 4,
+   "filtradas": 2,
    "error": null
   },
   {
