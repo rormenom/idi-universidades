@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T19:04:28.549816+00:00",
+ "actualizado": "2026-12-29T02:58:36.347843+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -57,7 +57,7 @@
    "metodo": "RSS",
    "url": "https://noticias.unab.cl/feed/",
    "revisadas": 200,
-   "filtradas": 33,
+   "filtradas": 35,
    "error": null
   },
   {
@@ -107,6 +107,82 @@
   }
  ],
  "noticias": [
+  {
+   "id": "c450e1f147a37bc5",
+   "titulo": "Investigador de FACOM-UDLA presenta estudio sobre lenguaje y autismo en encuentro científico internacional en Finlandia",
+   "url": "https://actualidad.udla.cl/2026/12/investigador-de-facom-udla-presenta-estudio-sobre-lenguaje-y-autismo-en-encuentro-cientifico-internacional-en-finlandia/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/12/Felipe-von-Hausen-01-1-683x1024.jpeg",
+   "foto_buscada": true,
+   "fecha": "2026-12-28T21:50:46+00:00",
+   "visto": "2026-12-29T02:58:36.347843+00:00"
+  },
+  {
+   "id": "0ea22c030b9f2366",
+   "titulo": "Investigador de CIPAES-UDLA presenta en Dublín estudio sobre procesamiento psicolingüístico y traducción",
+   "url": "https://actualidad.udla.cl/2026/12/investigador-de-cipaes-udla-presenta-en-dublin-estudio-sobre-procesamiento-psicolinguistico-y-traduccion/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/12/Felipe-Von-Hausen-02-1-768x1024.jpeg",
+   "foto_buscada": true,
+   "fecha": "2026-12-28T21:33:14+00:00",
+   "visto": "2026-12-29T02:58:36.347843+00:00"
+  },
+  {
+   "id": "7474f9e6dc6f9558",
+   "titulo": "Magíster en Educación Emocional UNAB aborda bienestar docente junto a investigador de U. de Málaga",
+   "url": "https://noticias.unab.cl/magister-en-educacion-emocional-unab-aborda-bienestar-docente-junto-a-investigador-de-u-de-malaga/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Educación",
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2025/10/unab-fachada-casona.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-28T19:21:46+00:00",
+   "visto": "2026-12-29T02:58:36.347843+00:00"
+  },
+  {
+   "id": "87c627eade7b5a84",
+   "titulo": "Más de 40 docentes de Ingeniería UNAB participaron en talleres para fortalecer la innovación en la enseñanza del emprendimiento",
+   "url": "https://noticias.unab.cl/mas-de-40-docentes-de-ingenieria-unab-participaron-en-talleres-para-fortalecer-la-innovacion-en-la-ensenanza-del-emprendimiento/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "Innovación y transferencia",
+    "Emprendimiento"
+   ],
+   "hashtags": [
+    "Emprendimiento",
+    "Educación",
+    "Innovación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2022/12/FACHADA-VARAS-LOGO.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-28T19:12:11+00:00",
+   "visto": "2026-12-29T02:58:36.347843+00:00"
+  },
   {
    "id": "195475ebd6896beb",
    "titulo": "Radio Agricultura | Investigadora UNAB entrega consejos para vivir una vejez plena en Chile",
