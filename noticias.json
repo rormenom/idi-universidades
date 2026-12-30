@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T11:54:33.408745+00:00",
+ "actualizado": "2026-12-30T19:34:52.882953+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -57,7 +57,7 @@
    "metodo": "RSS",
    "url": "https://noticias.unab.cl/feed/",
    "revisadas": 200,
-   "filtradas": 32,
+   "filtradas": 33,
    "error": null
   },
   {
@@ -107,6 +107,24 @@
   }
  ],
  "noticias": [
+  {
+   "id": "97b0a665b8c72584",
+   "titulo": "Radio Bío-Bío Valparaíso | Entrevista a investigador del CIMARQ UNAB por el fenómeno de El Niño",
+   "url": "https://noticias.unab.cl/radio-bio-bio-valparaiso-entrevista-a-investigador-del-cimarq-unab-por-el-fenomeno-de-el-nino/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2024/11/Sebastian-Klarian-3-900x600-1.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-30T17:12:20+00:00",
+   "visto": "2026-12-30T19:34:52.882953+00:00"
+  },
   {
    "id": "c450e1f147a37bc5",
    "titulo": "Investigador de FACOM-UDLA presenta estudio sobre lenguaje y autismo en encuentro científico internacional en Finlandia",
