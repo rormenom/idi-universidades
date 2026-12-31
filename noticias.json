@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T09:28:28.571917+00:00",
+ "actualizado": "2026-12-31T17:55:34.273666+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -75,7 +75,7 @@
    "metodo": "RSS",
    "url": "https://actualidad.udla.cl/feed/",
    "revisadas": 12,
-   "filtradas": 2,
+   "filtradas": 4,
    "error": null
   },
   {
@@ -89,12 +89,12 @@
   },
   {
    "sigla": "3IE-USM",
-   "ok": true,
-   "metodo": "RSS",
-   "url": "https://3ie.usm.cl/feed/",
-   "revisadas": 10,
-   "filtradas": 9,
-   "error": null
+   "ok": false,
+   "metodo": null,
+   "url": null,
+   "revisadas": 0,
+   "filtradas": 0,
+   "error": "sin titulares"
   },
   {
    "sigla": "UCT-DIRITT",
@@ -107,6 +107,60 @@
   }
  ],
  "noticias": [
+  {
+   "id": "2fe6277737e821ee",
+   "titulo": "Académico UDLA lidera primera investigación en Latinoamérica sobre llamados “químicos eternos”",
+   "url": "https://actualidad.udla.cl/2026/12/pfas-primera-investigacion-latinoamerica/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/12/Quimicos-eternos-1024x614.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-31T15:56:07+00:00",
+   "visto": "2026-12-31T17:55:34.273666+00:00"
+  },
+  {
+   "id": "7ed98ee288f6accd",
+   "titulo": "LT | Premios nacionales reflexionan sobre el fracaso en la investigación",
+   "url": "https://noticias.unab.cl/lt-premios-nacionales-reflexionan-sobre-el-fracaso-en-la-investigacion/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2024/07/Logo-La-Tercera.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-31T15:45:13+00:00",
+   "visto": "2026-12-31T17:55:34.273666+00:00"
+  },
+  {
+   "id": "69e3ed0460ea5c8d",
+   "titulo": "Facultad de Derecho UDLA apuesta por la innovación y el desarrollo de nuevas competencias jurídicas",
+   "url": "https://actualidad.udla.cl/2026/12/facultad-de-derecho-udla-apuesta-por-la-innovacion-y-el-desarrollo-de-nuevas-competencias-juridicas/",
+   "sigla": "UDLA",
+   "universidad": "Universidad de Las Américas",
+   "conce": true,
+   "categorias": [
+    "Innovación y transferencia"
+   ],
+   "hashtags": [
+    "Innovación"
+   ],
+   "imagen": "https://actualidad.udla.cl/wp-content/uploads/sites/15/2026/12/0_001-3-1-805x1024.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-31T14:59:51+00:00",
+   "visto": "2026-12-31T17:55:34.273666+00:00"
+  },
   {
    "id": "1ab73d333f8640d4",
    "titulo": "Universidad Andrés Bello celebró su Jornada Anual de Investigación y Desarrollo 2026",
