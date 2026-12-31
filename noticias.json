@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T19:34:52.882953+00:00",
+ "actualizado": "2026-12-31T01:04:22.080388+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -57,7 +57,7 @@
    "metodo": "RSS",
    "url": "https://noticias.unab.cl/feed/",
    "revisadas": 200,
-   "filtradas": 33,
+   "filtradas": 34,
    "error": null
   },
   {
@@ -71,12 +71,12 @@
   },
   {
    "sigla": "UDLA",
-   "ok": true,
-   "metodo": "RSS",
-   "url": "https://actualidad.udla.cl/feed/",
-   "revisadas": 12,
-   "filtradas": 2,
-   "error": null
+   "ok": false,
+   "metodo": null,
+   "url": null,
+   "revisadas": 0,
+   "filtradas": 0,
+   "error": "HTTP 403"
   },
   {
    "sigla": "USM",
@@ -107,6 +107,42 @@
   }
  ],
  "noticias": [
+  {
+   "id": "1ab73d333f8640d4",
+   "titulo": "Universidad Andrés Bello celebró su Jornada Anual de Investigación y Desarrollo 2026",
+   "url": "https://noticias.unab.cl/universidad-andres-bello-celebro-su-jornada-anual-de-investigacion-y-desarrollo-2026/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Investigación"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2026/12/Jornada-Anual-de-Investigacion-y-Desarrollo-2026_CRA022-700x467-1.webp",
+   "foto_buscada": true,
+   "fecha": "2026-12-30T21:18:23+00:00",
+   "visto": "2026-12-31T01:04:22.080388+00:00"
+  },
+  {
+   "id": "81536230cc9482ed",
+   "titulo": "Estudiantes UNAB viajarán a Boston tras ganar Programa de Apoyo al Emprendimiento Innovador 2026",
+   "url": "https://noticias.unab.cl/estudiantes-unab-viajaran-a-boston-tras-ganar-programa-de-apoyo-al-emprendimiento-innovador-2026/",
+   "sigla": "UNAB",
+   "universidad": "Universidad Andrés Bello",
+   "conce": true,
+   "categorias": [
+    "Emprendimiento"
+   ],
+   "hashtags": [
+    "Emprendimiento"
+   ],
+   "imagen": "https://noticias.unab.cl/assets/uploads/2025/12/Entrega-becas-Endowment-CR49-800x534-2.jpg",
+   "foto_buscada": true,
+   "fecha": "2026-12-30T20:17:27+00:00",
+   "visto": "2026-12-31T01:04:22.080388+00:00"
+  },
   {
    "id": "97b0a665b8c72584",
    "titulo": "Radio Bío-Bío Valparaíso | Entrevista a investigador del CIMARQ UNAB por el fenómeno de El Niño",
