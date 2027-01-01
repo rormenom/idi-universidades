@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T16:43:12.536860+00:00",
+ "actualizado": "2027-01-01T23:40:52.965603+00:00",
  "categorias": [
   "I+D",
   "Innovación y transferencia",
@@ -30,7 +30,7 @@
    "metodo": "RSS",
    "url": "https://ucsc.cl/medios-ucsc/noticias/feed/",
    "revisadas": 10,
-   "filtradas": 0,
+   "filtradas": 1,
    "error": null
   },
   {
@@ -160,6 +160,25 @@
    "foto_buscada": true,
    "fecha": "2026-12-31T14:59:51+00:00",
    "visto": "2026-12-31T17:55:34.273666+00:00"
+  },
+  {
+   "id": "2e0712b95b85e625",
+   "titulo": "Construir el Biobío del 2050 exige conectar la investigación con una visión compartida de desarrollo",
+   "url": "https://ucsc.cl/medios-ucsc/noticias/2026/12/construir-el-biobio-del-2050-exige-conectar-la-investigacion-con-una-vision-compartida-de-desarrollo/",
+   "sigla": "UCSC",
+   "universidad": "Universidad Católica de la Santísima Concepción",
+   "conce": true,
+   "categorias": [
+    "I+D"
+   ],
+   "hashtags": [
+    "Biobío",
+    "Investigación"
+   ],
+   "imagen": "https://media.ucsc.cl/uploads/2027/01/10-1.jpg?class=full",
+   "foto_buscada": true,
+   "fecha": "2026-12-31T13:00:00+00:00",
+   "visto": "2027-01-01T23:40:52.965603+00:00"
   },
   {
    "id": "1ab73d333f8640d4",
